@@ -1,0 +1,30 @@
+{
+ "source": "forums",
+ "part": "fineweb_forums",
+ "inputs": [
+  "work/forums.jsonl.gz",
+  "work/forums_extra.jsonl.gz"
+ ],
+ "fmt": "jsonl",
+ "chars_read": 129761796,
+ "docs_read": 73713,
+ "dedup_paragraphs": 0,
+ "dedup_chars": 0,
+ "mixed_case_tokens_dropped": 14522,
+ "prunes": 0,
+ "types": 385920,
+ "lexicon_filter": true,
+ "min_coverage": 0.5,
+ "seconds": 53,
+ "docs_in": 73713,
+ "docs_kept": 73626,
+ "chunks": 22423155,
+ "docs_foreign_letters": 82,
+ "chunks_foreign_letters": 32452,
+ "docs_low_coverage": 5,
+ "chunks_low_coverage": 1335,
+ "tokens": 21294787,
+ "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+ "desc": "Forum and discussion pages from FineWeb-2 Bulgarian (bul_Cyrl), selected by URL (from the 560 evenly sampled row groups plus 487 extra row groups with the most forum pages)",
+ "license": "ODC-By 1.0"
+}

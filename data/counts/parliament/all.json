@@ -1,0 +1,29 @@
+{
+ "source": "parliament",
+ "part": "all",
+ "inputs": [
+  "-"
+ ],
+ "fmt": "tsvcol",
+ "chars_read": 175144803,
+ "docs_read": 210018,
+ "dedup_paragraphs": 0,
+ "dedup_chars": 0,
+ "mixed_case_tokens_dropped": 7193,
+ "prunes": 0,
+ "types": 160247,
+ "lexicon_filter": true,
+ "min_coverage": 0.5,
+ "seconds": 136,
+ "docs_in": 210018,
+ "docs_kept": 209661,
+ "chunks": 26602060,
+ "docs_foreign_letters": 355,
+ "chunks_foreign_letters": 22974,
+ "docs_low_coverage": 2,
+ "chunks_low_coverage": 338,
+ "tokens": 25649362,
+ "url": "https://www.clarin.si/repository/xmlui/bitstream/handle/11356/2004/ParlaMint-BG.tgz",
+ "desc": "ParlaMint-BG 5.0, plenary debates of the National Assembly 2014-2022",
+ "license": "CC BY 4.0"
+}

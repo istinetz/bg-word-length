@@ -1,0 +1,7 @@
+# downloads, intermediate files, browser test profile and screenshots
+work/
+site/_test/
+data/qa/
+data/mock_chart*.json
+__pycache__/
+*.pyc

@@ -1,0 +1,383 @@
+word	verdict	junk_share	main_uses	junk_kinds	note	decision
+яй	MIXED	0.35	interjection 'ay-yay' (child laugh, Balkan 'яй'); dialect/colloquial (ми се яй = I want to eat; Яй ся = right now)	Hmong title 'фу яй бан/бай/вай' (3 of 6 book hits); character name Yai (subtitles, wikipedia)	books (2nd source) is half junk; subtitles (top, dropped) mix interjection and name Yai	keep
+нут	MIXED	0.3	carpentry 'groove' (нут и перо, tongue-and-groove) in web/wikipedia	Egyptian goddess Nut (books, wikipedia lists); untranslated English 'nut' = crazy (subtitles); machine-translated spam 'нут *0+ гира'	borderline GENUINE; web (main remaining source) is mostly the genuine carpentry term	keep
+муу	MIXED	0.45	onomatopoeia 'moo'	typos of 'му' (съдбата муу, царствената муу съпруга, феновете муу); Chinese dish 'муу гуу гай пан', 'муу шу'; Egyptian 'муу танц'	small samples (2-4 per source) in all remaining sources, about half junk each	keep
+кеп	MIXED	0.55	fishing landing net (dominant in web, also news)	'Кеп' = Cap (captain address/nickname, e.g. Captain America) in subtitles and books; Cambodian province Kep (wikipedia)	web (top, genuine) is dropped, so the chart rests on subtitles/books where captain-address dominates; counted half-junk since it is a translationese clipping of 'captain'	exclude
+пуд	GENUINE	0.15	pood, Russian weight unit (established loan)	web 'пуд' = truncated machine-translated 'pudding'; one stutter fragment 'пот… пуд…'		keep
+къч	GENUINE	0.25	kick of a horse/donkey (хвърлям къч)	Kutch district, India (wikipedia); typo 'къч' for 'към' (news); sentence-start 'Къч:' (subtitles, probably a name)	borderline; wikipedia hits mostly the place name	keep
+азе	GENUINE	0.15	dialect/archaic 'I' (азе)	French place 'Азе ле Ридо'; ISO code 'aze' transliterated; machine translation 'Аз, себе си и азе'	top source forums (dialect joke) dropped	keep
+еон	GENUINE	0.25	aeon (geology, theology, general)	character names 'Еон Тал' (books), 'Еон' (subtitles); king Eon of Aksum	news rate 0.0424 shown with l0/I0 counts - inconsistent, check	keep
+ямб	GENUINE	0.02	iamb (poetry); dice game 'ямб'	none seen		keep
+поя	MIXED	0.3	verb 'give drink, water (animals)'; dialect 'пея'	typos of 'моя' (на поя позната, към поя пост) and 'по' (books: още поя напрегнат); 'поя' = poi spinning (wikipedia)	forums (weight 1.4) has only 2 hits, 1 junk - thin sample	keep
+уно	JUNK	0.8	jocular 'нумеро уно' (news)	brands Fiat Uno, Peg Perego Uno, фромилид уно; Spanish/Italian phrases (Дос а уно, уно гранде малоре); name Uno; garbled forum text	forums (weight 1.4) is entirely brand/garbled	exclude
+фит	JUNK	0.64	fashion/fitness anglicism (слим фит, добър фит, организмът е фит, аква фит)	Latin 'fit' (ex nihilo nihil fit, non ex quovis ligno fit); brand 'Е фит'; 'фит'' = feet (containers); name Фит; fragment 'Гри - фит'; garbled 'фит' in bit counts	near the MIXED/JUNK boundary; genuine anglicism lives mainly in web (top, dropped)	exclude
+зоо	GENUINE	0.2	clipped noun 'zoo' (работа в зоо); prefix written apart (зоо магазин, зоо парк)	names 'Зоо Палат', 'Зоо Лешна'	most hits are the prefix of a compound written as a separate word (non-standard spelling, but writer usage, not a cleaning artifact)	keep
+юпи	GENUINE	0.03	yuppie; interjection 'yippee'	none seen		keep
+екю	GENUINE	0.02	écu (old French coin); ECU currency	none seen		keep
+вял	GENUINE	0	adjective 'sluggish, limp'	none seen		keep
+яре	GENUINE	0.02	kid (young goat); idiom 'от стара коза яре'	none seen		keep
+тат	JUNK	0.7	archaic 'thief' (gloss); colloquial 'тат' = dad (forums)	split 'тат ко' (татко); medical abbreviation ТАТ (antithyroid antibodies); 'тат.' = Tatar abbreviation (wikipedia, dropped); Sanskrit 'Ом тат сат'; Hebrew letter names; name Тат; garbled web text	forums (weight 1.4) and books carry most remaining weight and are mostly junk	exclude
+фил	JUNK	0.85	'-phile' used as a word (parliament: 'фил' или 'фоб')	name Phil (thousands of sentence-start hits, partly kept after scaling); abbreviations 'Фил.' (Philippians), 'фил.' (philosophy subject)	lowercase hits in books/web/wikipedia not sampled, but no genuine Bulgarian noun is visible	exclude
+тек	MIXED	0.35	'odd' (number) in 'чифт и тек', 'бяха тек'; dialect 'only/just'; loan in 'хай тек', 'тек хаус'	typo 'до тек' for 'до тук' (forums); name 'Тек Чонг'; broken encoding 'тек�'; garbled machine translation	forums weight 1.4 with only 3 hits, both samples typos	keep
+чоп	GENUINE	0.05	lot (теглим чоп, хвърляме чоп); poker 'chop'	Ukrainian town Чоп (wikipedia)		keep
+йон	GENUINE	0.2	ion (chemistry/physics)	names Йон (Romanian Ion, Korean, Jon) at sentence start	top source wikipedia dropped	keep
+осов	GENUINE	0	adjective 'axial'	village Осов (wikipedia, dropped)		keep
+чам	GENUINE	0.22	pine wood (furniture); Cham people (ethnonym)	hyphenation 'Оби- чам'; English 'chum' (subtitles); place 'Чам Как'; 'чам сьомга' (chum salmon)	subtitles sample (3 hits) looks mostly junk - thin; books/web/forums clearly genuine	keep
+кюрк	GENUINE	0.1	fur-lined long coat (кюрк)	garbled product text 'Кюрк Брилянът'	top source books dropped	keep
+грак	GENUINE	0.05	croak (of ravens/crows)	typo 'грак' for 'крак' (subtitles)		keep
+лея	MIXED	0.45	Romanian/Moldovan leu; verb 'pour' (лея куршум, лея сълзи)	name Leia/Lea (Star Wars etc.) at sentence start in subtitles and books	news (top, mostly genuine) is dropped; even after I scaling, names are about half of subtitles/books counts	keep
+кил	GENUINE	0.2	keel (ships, birds, surfboards); gamer slang 'kill'	names 'Кил Ла Им', 'Кил Луи', city Kiel; English 'кил ми' = kill me; abbreviation 'Кил.пол.'	subtitles lowercase not clearly sampled - may contain more names/English	keep
+еха	GENUINE	0.02	interjection 'wow'; plural of ехо (medical 'свободно от еха')	none seen		keep
+зебу	GENUINE	0.02	zebu (cattle)	none seen		keep
+ска	MIXED	0.45	ska music; colloquial singular 'ска' = one ski (news)	OCR/word splits 'и ска' (= иска), 'българ ска', 'творчес- ска'; broken encoding '??ска??'; name 'Ска Келер'	books sample entirely splits	keep
+муша	MIXED	0.45	verb 'poke, stick into' (муша, муша се)	river Муша (Lithuania) (wikipedia); machine-translated 'mash' ('в муша'); typo 'муша дупка' (миша); name 'Муша Буша'; 'тази муша' (unclear, likely typo of муха)	thin samples	keep
+мушу	MIXED	0.58	dialectal/old loan 'мушу' = monsieur (books); idiom 'шушу-мушу' (gossip)	Disney dragon name Mushu; Chinese dish 'moo shu' (subtitles lowercase)	at the JUNK edge: subtitles are the top remaining source and are mostly name/dish; books (genuine) is the dropped top source	exclude
+кик	GENUINE	0.08	kick (кик бокс, лоу кик, кик лайт); onomatopoeia 'кик'	brand KiK; names Кик (subtitles)	most uses are split compound 'кик бокс' (standard 'кикбокс')	keep
+шот	MIXED	0.35	shot (drink); poker slang 'shot'	'шот' = colloquial misspelling of 'щот' (= защото) in forums/web; Arabic 'шот' (salt lake) in books; place 'Шот Мелрир'; name Шот	forums (weight 1.4) about half 'щот'	keep
+ярд	MIXED	0.35	yard (unit of length)	lowercase name part 'Скотланд ярд' (news, forums, books), 'Ню Йорк нави ярд' (wikipedia)	news/forums samples are all Scotland Yard; subtitles (unit) are genuine	keep
+шоп	GENUINE	0.2	Shop (regional ethnonym, lowercase by rule); loan 'shop' (секс шоп, гифт шоп)	spam/machine translation 'топ шоп разтегателен маркуч'; band 'Пет шоп бойс'; village Шоп Тараклия		keep
+бод	GENUINE	0.15	stitch (кръстат бод, прав бод); stab of pain	typo 'бод наем' for 'под'; garbled subtitle lines ('забили в този бод')		keep
+ефес	GENUINE	0.1	hilt of a sword	city Ephesus (mostly mid-sentence, little counted); Hebrew 'ефес'		keep
+ос	GENUINE	0.07	axis; 'приоритетна ос' (EU programmes)	typos 'ос' for 'от' (news comments)		keep
+фриц	MIXED	0.3	'фриц' = German soldier (derogatory)	name Fritz (Фриц Ланг etc.) at sentence start	subtitles (top, dropped) also mostly name	keep
+сеат	JUNK	0.95	none really (brand used as noun 'червен сеат')	car brand SEAT (л.а. 'Сеат Толедо', 'сеат ибиза'); garbled '0-тия сеат'		exclude
+сърч	GENUINE	0.1	internet slang 'search' (пусни един сърч в гугъл); 'екзекютив сърч'	truncated 'сърчице… сърч…'; name 'Сърч Блок'; song title	anglicism slang	keep
+пек	GENUINE	0.24	heat, scorching sun (пек)	names Peck/Baek at sentence start (subtitles); river Пек; 'Пек Дек' (gym machine); abbreviation 'пек. хартия'; typo 'все пек' for 'пак'	borderline; subtitles names partly survive I-scaling	keep
+зрак	GENUINE	0.03	archaic/poetic 'ray, light'	none (book title 'Гаснещ зрак' uses the word itself)		keep
+хак	GENUINE	0.15	idiom 'хак му е / хак да му е' (serves him right); hack (computing, gaming, hack squat)	Korean names 'Хак Мьонг Гам', 'Хак Нам'		keep
+цедя	GENUINE	0	verb 'strain, express (breast milk), squeeze'	none	forums (top) dropped; all genuine	keep
+осел	GENUINE	0.05	donkey (archaic/biblical)	Russian title 'Золотой осел'; Tibetan name Осел (books, dropped)		keep
+фю	GENUINE	0.1	interjection (whistle, relief, disdain; bird call)	name 'Фю Йен' in subtitles; split 'фю мерия' (парфюмерия)	subtitles (dropped as top source) are full of 'Фю Йен' name at line start	keep
+гег	GENUINE	0.05	noun 'gag' (comic); ethnonym Gheg (Albanian)	heading 'Гег на Ethnologue'		keep
+гем	JUNK	0.8	dictionary sense ('bit, bridle') not seen; Bujold 'ghem' caste in books (dropped top source)	nickname/abbreviation in news comments ('рейтинга на гем'); site/user name in forums; typo for гейм; name 'Гем Чон'	very thin after trimming (forums 1 hit, news 4); books-only fictional term	exclude
+вря	GENUINE	0.1	verb 'boil, seethe' (вря/вра); aorist of вра 'shove' (се вря)	machine-translation garbage ('вря на Gene Sarazen'); 'Вря на badinger'		keep
+реп	JUNK	0.85	colloquial 'rap'; slang 'rep(utation)' (rare)	truncated words (реп... = репутация, републиканци, репродукция); abbreviation 'реп.' = република ('Реп. Корея', 'реп. Северна Македония')	news/web stubs end in '...'/'..'	exclude
+тец	JUNK	0.95	none as a word; lowercase acronym ТЕЦ (district heating) in real-estate ads and forums	lowercase abbreviation ТЕЦ; 'тука тец' garbage	real informal usage, not a cleaning error, but an abbreviation; unlike вуз it is not lexicalized lowercase	exclude
+неи	JUNK	0.8	archaic/dialect pronoun 'ней/нея' (her), mainly in books, which is dropped as top source	typos for 'не и', 'ни', 'ние', 'не й'; Greek place names (Неи Епиватес, Неи Пори); Maori text in subtitles	forums: 1 hit only	exclude
+ух	GENUINE	0.03	interjection	occasional spam word list		keep
+дур	JUNK	0.75	Turkish-loan interjection 'stop!' in Bulgarian prose (books, dropped as top); dialect 'until' (дури)	Avar and Ossetian words in wikipedia; Barad-dûr fragment; 'чукун-дур' fragment; name-fragment wordplay in subtitles	forums only 2 hits (both junk) but they carry the most weight	exclude
+шол	MIXED	0.35	meat cut 'sirloin/loin' (телешки/свински шол)	surname Шол (Scholl, Boom founder); brand 'Шол гел' / 'Др. Шол'; subtitle character Шол incl. lowercase ('отидем шол')	subtitle lowercase share uncertain (1 sample)	keep
+цоп	GENUINE	0.03	onomatopoeia 'plop/splash'; forum 'jump in' (цоп в новата тема)	book title 'Цоп и Цап'		keep
+цол	GENUINE	0.1	unit 'inch' (pipe sizes, tyres)	Korean names in wikipedia lists (Цол Хьок Ан); Slovenian village		keep
+кел	GENUINE	0.23	idiom 'кел файда' (no use); 'кел' scalp ringworm; 'kale'	name Kel/Кел (subtitles, books); German town Kehl; village name	borderline	keep
+вуз	GENUINE	0.05	lexicalized acronym noun 'university' (officially lowercase вуз)	'Вуз аве' in subtitles	ALL CAPS ВУЗ correctly excluded	keep
+коч	GENUINE	0.1	dialect 'ram' (male sheep); insult	surname Коч (Turkish); 'Меган коч' (coupé)		keep
+ева	JUNK	0.9	dialect 'here is' (ева го) possible but not seen	name Eva in lowercase; magazine 'Ева'; suffix '-ева' with leading hyphen counted; vulgar typo ('да го ева')	top source forums dropped; lowercase hits in web/news are names and suffixes	exclude
+гра	MIXED	0.45	part of loan phrases 'фоа гра', 'Марди гра'; crow cry 'гра'; Gras rifle 'пушка гра'	truncated 'гра..' (град); grams abbreviation; typos for 'град'/'игра'	loan-phrase component counted genuine; would rise to ~0.8 if multiword loans are excluded	keep
+аба	GENUINE	0.22	coarse woollen cloth / cloak; idiom 'говоря на аба'	name Аба (subtitles); Nigerian city Aba; typos ('Аба хора', 'Аба такова')	borderline; forums partly a bilingual word list	keep
+шит	GENUINE	0.1	anglicism slang 'shit' ('шит тест', 'пълен шит'); participle 'sewn'	name 'Шит Раг'		keep
+цък	GENUINE	0.03	onomatopoeia/interjection 'click', tsk; link text 'цък'; game 'Цък-цък'			keep
+гъна	GENUINE	0.05	verb 'bend, cringe' (се гъна); 'a crease'	'пет гъна' unclear		keep
+мижа	GENUINE	0.03	verb 'squint, close eyes'			keep
+ща	GENUINE	0.1	colloquial/dialect 'want' (не ща); dialect future particle	typos for 'ще' ('те ща са', 'ща създават')		keep
+джус	GENUINE	0.25	loanword 'juice'; 'джус фийстинг'	names Juice WRLD, Beetlejuice, Джус Кларк; brand 'Литекс джус'	thin after trimming (top source subtitles dropped)	keep
+лито	GENUINE	0.1	textile 'plain weave' (сплитка лито)	name Leto (Dune) in subtitles/books/wiki	top source wikipedia dropped	keep
+дип	GENUINE	0.1	'dip' sauce; dialect 'quite, at all' (не е дип голям); 'dip meter'	name Дип; truncations 'дип.' (диплома, дипломатически) in news	news (dropped top) has stubs	keep
+рой	MIXED	0.35	'swarm', 'host of'; imperative of роя 'dig'	name Roy (subtitles, web, wiki); OCR split 'Б рой' (брой)	forums thin (10 hits); name I mostly suppressed by scaling but still large	keep
+упс	GENUINE	0.02	interjection 'oops'			keep
+маор	GENUINE	0.15	noun 'a Maori'	name Маор (Maor Cohen, Maor Harush)		keep
+опия	GENUINE	0.1	verb 'get intoxicated' (се опия); oblique form of опий 'opium'; dialect 'those' (опия скали)	typo for 'опция'		keep
+вия	MIXED	0.35	verb 'howl'	typos for 'ви я', 'вие', 'видя'; ordinal suffix fragments '0-вия', 'пър- вия', 'яйчнико- вия'; name Villa (Вия)	subtitles lowercase mostly typos; leading-hyphen tokens counted	keep
+хуй	GENUINE	0.08	vulgar slang 'dick' (established Russian loan); song title 'Бай хуй'	Russian poem in forums		keep
+мюре	GENUINE	0.03	'decoy (duck)', fig. 'puppet/front'	names in books (Мюре)		keep
+ким	MIXED	0.3	spice 'caraway/cumin'	names Kim (Ким Чен-ун, Ким Клайстерс etc.) at sentence/line start	name I heavily scaled down but subtitles/books/wiki still ~40-50% name	keep
+ват	GENUINE	0.23	unit 'watt'; Thai temple 'wat'	split verb endings (изключват ват, осмеля ват, доверя- ват, леку- ват, еб@ват); brand 'Пирин ват'	borderline; OCR/hyphenation splits in books and forums	keep
+блея	GENUINE	0.02	verb 'bleat'; colloq. 'gape, daydream'			keep
+стяг	GENUINE	0.05	archaic/poetic 'banner'	magazine 'Стяг'; 'от стяг' (likely сняг typo) in weather news		keep
+важа	JUNK	0.85	dialect 'be valid, matter' (пред бащата важа), rare	typos for 'важна' and 'важи'; Georgian name Важа; 'Важа чест' (Ваша)	small counts everywhere; most hits are typos	exclude
+муча	GENUINE	0.05	verb 'moo, low'; colloq. 'groan'	title 'Муча Луча' (suppressed by scaling)		keep
+сейм	GENUINE	0.05	noun 'sejm, diet (parliament)'	barley variety 'Сейм'		keep
+денк	GENUINE	0.03	noun 'bale, bundle'	Chinese name Денк Ту		keep
+сонм	GENUINE	0.12	bookish 'host, multitude'	publisher 'Сонм' in wikipedia		keep
+тир	GENUINE	0.14	'lorry, truck'; 'shooting range'	name Tyr / city Tyre, characters in subtitles		keep
+рис	GENUINE	0.24	'lynx'	abbreviation 'рис.' (рисунка/figure); name Rhys; Russian 'рис' (rice) in translated recipe; 'риск' fragment	borderline; forums (5 hits) mostly junk	keep
+ин	GENUINE	0.15	loan phrases 'ин витро', 'ин хаус'; 'ин' yin	Italian/Austrian place names (Санто Стефано ин Аспромонте, Хал ин Тирол); Chinese names; 'Комфърт ин' (Inn); 'реституцио ин интегрум'	~85% of weight is 'ин витро'/'ин хаус': JUNK if multiword foreign phrases are excluded	keep
+шип	GENUINE	0.05	'thorn, spike'; heel spur	machine-translated text		keep
+арап	GENUINE	0.2	archaic 'Moor, black man'; folk dance 'Арап'	name 'Арап ага'; actor Arap Bethke; 'Даниел арап Мои'	top source wikipedia (mostly names) dropped	keep
+пике	GENUINE	0.2	fabric 'piqué'; 'dive' (aviation); card game term	footballer Piqué (also lowercase in news)	top source subtitles dropped	keep
+юз	MIXED	0.50	Turkism 'hundred (drams)' as wine measure ('един юз вино'); Old Bulgarian letter yus (forums, dropped)	Turkish text (number phrases 'докуз юз доксан', 'бин ики юз'); Persian/Arabic name 'Юз Асаф/Юз о Кристо'; name Юз Алешковски	very thin: books 9, wiki 2 counted hits; wiki share is all Turkish/etymology	exclude
+уху	GENUINE	0.02	interjection 'uh-huh/whoo'; owl hoot	(Uhu brand, Wuhu city, Russian web text - all at zero counted weight)	only books remain after trimming; subtitles (dropped) also interjection	keep
+щаг	GENUINE	0.12	nautical 'stay' (mast rope)	surname Stag/Staeg in subtitles; one unclear poetic line	forums share rests on 1 hit	keep
+мък	GENUINE	0.24	idiom 'ни гък, ни мък'	word splits ('Ка мък' = Камък); typos for мъка/пък	borderline; web lowercase hits (2/2 sampled) are splits/typos; subtitle sentence-start hits are a name	keep
+роя	GENUINE	0.23	definite short form of рой 'swarm' (bees, meteors, crowd)	name Роя Хамад; river/place Роя in lists; typos for роля/тоя	borderline	keep
+щок	JUNK	0.86	(genuine only in dropped wikipedia/books: anchor stock, flagpole, salt stock, cello endpin)	typos for шок (shock) and щом; surname Stock	trimmed sources (forums, subtitles, web) are mostly typos; forums only 2 hits	exclude
+аул	GENUINE	0.12	'aul' (Central Asian/Caucasian or Bulgar village)	some names/place parts at sentence start		keep
+вея	MIXED	0.53	verb 'wave/flutter' ('вея байряка', hair)	OCR error н->в: 'вея' for 'нея' in books (5 of 6 book samples); typos	books carry 0.6 of weight and are mostly OCR junk	exclude
+шаш	GENUINE	0.04	colloquial 'panic, shock' ('шаш и паника')	Church Slavonic alphabet table; show title Шаш		keep
+хун	GENUINE	0.12	'Hun' (people; insult for a barbarian/German)	Chinese/Korean names (Хун Ся, Хун Мин, Хун Лей)	subtitle lowercase hits not fully sampled	keep
+боц	GENUINE	0.05	child-talk/onomatopoeia 'poke, prick, injection'			keep
+хе	GENUINE	0.11	interjection/laughter 'heh'; dialect deictic 'there, so' ('хе тъй')	Korean names at line start in subtitles (Хе Су, Хе Йонг); spam; Native American place syllable		keep
+мра	GENUINE	0.04	archaic/colloquial 'die' ('ще мра')	truncated word (мра[мор]) in a web ad		keep
+цер	GENUINE	0.06	Turkey oak (Quercus cerris); 'cure' ('няма цер')	German 'der Ziege' nickname; garbled news headline		keep
+ока	MIXED	0.44	old weight measure 'oka'	typos for ако/това; truncated words ('ще ока.', 'се ока .'); names (Ока Рау, Ока Хачиро)	genuine measure dominates dropped books; forums and news hits are all junk	keep
+зоб	GENUINE	0.05	fodder/oats; fig. slang 'feed/dope'; Russianism 'goitre' in medical web text			keep
+неф	MIXED	0.40	architecture 'nave'	character name Неф at sentence start in books; Afrikaans title 'неф Ян'; typos for не/нефт; usernames	books (0.79 of weight) mix genuine nave with name hits	keep
+зян	GENUINE	0.01	'waste, loss' ('отиде зян')			keep
+юан	GENUINE	0.15	Chinese currency yuan	Chinese names (Юан Шикай, Юан Цзя)		keep
+жуля	GENUINE	0.00	'scrub'; slang 'guzzle (drink)'			keep
+жужа	GENUINE	0.21	verb 'buzz'	female name Жужа (Polgar, blog author) at sentence start	borderline; small counts	keep
+ора	GENUINE	0.17	dialect 'people' (= хора); verb 'plough'	split 'Х ора'; Spanish 'qué hora es'; local currency Ora		keep
+як	GENUINE	0.04	'strong, sturdy, cool'; yak (animal)	Ukrainian text in wikipedia		keep
+дий	MIXED	0.44	interjection 'giddy-up'	names at sentence start in books (John Dee, Dee Brown etc.); Thai transliteration; DIY transliteration; name lists	books carry 0.83 of weight; about 3/4 of sampled capitalized book hits are the name Дий	keep
+пуле	MIXED	0.42	dialect 'chick' ('бърза като пуле пред майка си'); archaic 'ball, bullet'	French poulet in menus/subtitles ('пуле роти', 'тахин дьо пуле'); names (А. Пуле)	thin sample	keep
+заям	GENUINE	0.00	verb 'pick a fight' ('да се заям')			keep
+теша	GENUINE	0.08	verb 'console, comfort'	name Теша in subtitles	forums share rests on 1 hit	keep
+чорт	JUNK	0.71	Russianism interjection 'devil' used in Bulgarian prose (mainly dropped books)	band member pseudonym Чорт (wiki); Russian/Ukrainian quotes in web	genuine in books, but trimmed weight is wiki/web junk; tiny counts (wiki 9, web 5)	exclude
+рул	GENUINE	0.05	ship's rudder/helm ('рул наляво')			keep
+пин	GENUINE	0.17	PIN ('пин код'); connector pin	foreign gibberish in subtitles; machine-translated product spam; unclear 'обитавани от пин'	PIN is an acronym-derived loan; treated as lexicalized	keep
+гък	GENUINE	0.00	'not a peep' ('без гък да каже')			keep
+евин	MIXED	0.37	'Eve's' ('евин костюм', 'евин плаж')	names Евин (Wheel of Time, Evin prison, Ebru Timtik case) at sentence start		keep
+орен	JUNK	0.65	'arable' ('орен слой') - rare	split 'Л орен' (Лорен); names Орен (Орен Пели, Орен Риф); chess tournament 'Open' transliteration; game castle Oren	news has rate 0.0109 with l0/I0 (data inconsistency)	exclude
+уха	GENUINE	0.04	interjection 'wow'; Russian fish soup 'ukha'	Russian text; wordplay fragment		keep
+злак	GENUINE	0.18	poetic/biblical 'grass, herb' (Vazov 'в буря скършен злак')	book title Злак	news has rate 0.0132 with zero counts (data inconsistency)	keep
+бот	GENUINE	0.05	software bot; boat (Russianism, nautical)			keep
+гюме	GENUINE	0.00	hunting blind ('чака на гюме')			keep
+найк	JUNK	0.95	(none)	brand Nike written lowercase; invented plant in a translated novel		exclude
+пук	GENUINE	0.06	'на пук' (in spite); onomatopoeia 'pop'	name Puck/film title; typo for пък		keep
+церя	GENUINE	0.06	verb 'heal'	typo for царя		keep
+ези	GENUINE	0.08	'heads' (coin)	split 'ези кова' (езикова); typos for тези/език		keep
+фас	GENUINE	0.02	cigarette butt; 'en face/frontal'; front sector	accent imitation ('на фас' = вас)		keep
+бяг	GENUINE	0.03	'run, flight' ('луд бяг', 'обърнаха в бяг')	film titles		keep
+свра	GENUINE	0.00	verb 'tuck oneself in' ('да се свра')			keep
+каик	GENUINE	0.08	caique (Turkish boat)	typo in web		keep
+еба	GENUINE	0.00	vulgar verb 'fuck' (curses)			keep
+банд	GENUINE	0.24	anglicism 'band' (music group, armband, radio band, hat band)	band names ('Насау банд', 'Дилетант банд', 'Банд Ейд')	borderline; whether anglicisms count is debatable	keep
+руча	GENUINE	0.09	dialect/slang 'eat' (Shop dialect, Pratchett Feegle speech)	name Руча; garbled machine translation in subtitles		keep
+юс	JUNK	0.7	name of the Old Cyrillic letter (голям/малък юс)	Latin 'jus' transliterated (ерор комунис фацит юс); 'юс. cit.' citation garble; character name Юс at sentence start; 'юс опън' (US Open), 'юс долар'	wikipedia (genuine letter name) is the top source and gets dropped; books carries ~78% of remaining weight and its samples are Latin/name; books sample thin (4)	exclude
+ек	GENUINE	0.22	poetic 'echo' (се носи ек, Балкански ек)	subtitle name Ек; hyphenation split 'побе-ден-ек'; conjugation-table split 'сека с ек'; magazine title Ек	books (all genuine) dropped; subtitles mostly junk but low weight	keep
+сък	JUNK	0.7	archaic/dialect 'dry branch' (изсъхнал сък); word-mention in etymology	typos for съм/със/сега ('Питал сък ги', 'Известна е сък'); splits of нисък/блясък ('ни сък', 'бля сък'); truncations	top source subtitles (typo for 'съм') dropped; news and web samples all junk	exclude
+сур	MIXED	0.45	dialect/folk 'grey' (сур елен); Turkish loan 'feast' in old text	French 'sur' in place names (Вилфренч сур Соан, Сур ла Монтан); 'сур' for 'сър' (sir) in subtitles; character name Сур; Persian month/fjord names	books (character Сур at sentence start) dropped; subtitles lowercase look like 'sir' transliteration	keep
+бач	MIXED	0.35	slang 'work, grind' (няма бач, 0 часа бач); slang address 'bro/uncle' (заповядай бач)	place names (Бач, Бач Данг); IT 'batch' (Праща се бач, Бач код); OCR split 'о бач е'; possibly names in subtitles	forums (all genuine 'work') dropped; subtitle 'Бач!' unclear; thin samples	keep
+ат	JUNK	0.65	archaic 'horse, steed' (books)	censored profanity fragments 'се*ат', 'е*ат', 'ши*ат'; abbreviation 'Ат.' (Атанас) in names/street names; suffix '-ат'; OCR splits; typos for 'от'; subtitle name Ат	books genuine but forums/news/web/subtitles samples nearly all junk	exclude
+ер	MIXED	0.58	letter names (ер голям/малък; Latin R as in 'пи по ер на квадрат', 'ер ха' Rh)	airline names (България ер, Хемус ер, Хели ер, Ер Франс); Arabic article (Мешра ер Рек, Аюн ер Рафик); abbreviation 'Ер. Кестнер'; suffix '- ер'; 'ер полисинг' (air policing); split 'фюр ер'	near JUNK; airline 'ер' recurs in news/parliament/forums/wiki	exclude
+жур	JUNK	0.7	'jour fixe, at-home soirée' (има своя жур, облечена като за жур); Polish soup żur	French phrases 'бон жур', 'ду жур', 'дю жур', 'льо жур'; perfume/brand names (Еклат дю жур, Премиер жур); newspaper title; truncation 'пред жур..'	forums (2nd source, 1.4 weight) samples are both perfume names; subtitles (bon jour) dropped	exclude
+исо	GENUINE	0.18	'iso', drone/ison voice in church and folk singing (държа исо)	names (Исо Масатомо, Исо де Маргента, Italian town Исо); ISO acronym (исо файл, милиона исо)		keep
+ау	GENUINE	0.02	interjection 'ow / wow'	Icelandic 'á' in place name (Йокюлсау ау Фьодлюм)	sentence-start capitals are the interjection itself	keep
+сап	GENUINE	0.24	'tool handle' (сап на брадва); 'glanders' disease	character name Сап; ISO language-code table; grape name Агач сап; typo for 'са'	borderline; subtitle 'Сап...' unclear	keep
+хъш	GENUINE	0.05	'haidut émigré / vagabond rebel' (Vazov), also figurative	subtitle character name Хъш	books (top) dropped	keep
+тюх	GENUINE	0.01	interjection of regret/annoyance			keep
+буй	GENUINE	0.12	'buoy'	Russian town Буй; Vietnamese name Буй; 'буй дой' (boy toy) in subtitles		keep
+бух	MIXED	0.4	onomatopoeia 'thump / plop'	character name Бух (subtitles, books); typos for 'бях' ('бух искала', 'аз бух се ядосал'); 'бух тромбин'; place name Бух Гол	forums (2nd source) ~1/3 typo 'бух' for 'бях'	keep
+туя	GENUINE	0.03	'thuja' (plant); colloquial 'this'	river Туя (wiki)		keep
+сая	MIXED	0.4	'shoe upper'; 'barn/sheep pen'; folk garment	invented term in a translated SF novel (последователи на сая, нарушил сая); typo 'сая' for 'са я'; character names (subtitles)	wiki (genuine + name) dropped; books split between fiction term and genuine 'barn'	keep
+нит	GENUINE	0.15	'rivet'; photometric unit nit; dialect 'нит' = 'нито'; poker slang 'nit'	splits of 'нито' ('нит един', 'нит о'); subtitle 'Нит...'	forums (poker slang) dropped	keep
+афиф	GENUINE	0.1	slang 'flimsy, fake, sham'	footballer name Афиф		keep
+къш	GENUINE	0.05	interjection 'shoo'	typo 'къш' for 'към' (forums)		keep
+лая	GENUINE	0.2	verb 'bark' (1sg) and noun 'лай' (gen. form: лая на кучетата)	split of 'желая' ('Же лая'); machine-translated 'ви лая'; actress name Лая; subtitle names		keep
+пъдя	GENUINE	0	verb 'chase away'			keep
+бдя	GENUINE	0	verb 'keep vigil, watch over'			keep
+ему	MIXED	0.58	'emu' (bird, emu oil)	Russian text (светлая ему память, вернуть ему); Church Slavonic/Old Bulgarian quotes (рече ему, рѡд ему); split 'н ему' (не му); truncated 'ему...'	near JUNK; wiki (top, mostly Slavonic/Russian) dropped	exclude
+сааб	GENUINE	0.22	lowercase 'a Saab car' (стария сааб, караш този сааб)	company name Сааб at sentence start (news, books)	brand-derived common noun; if those are excluded the word is JUNK	keep
+кая	MIXED	0.4	verb 'repent' (да не се кая); Turkish 'rock' inside lowercase toponyms (Харман кая, Кован кая)	names (Кая Гербер, Кая Канепи, subtitle Кая); typo 'кая' for 'края'	toponym 'кая' counted as genuine by the place-name rule; if not, junk ~0.8	keep
+хек	GENUINE	0.24	'hake' (fish)	character name Хек (subtitles/books); 'хек карта' (hex map); stray 'хек' in machine-translated list	borderline; forums (all fish) dropped	keep
+шап	GENUINE	0.03	'foot-and-mouth disease'			keep
+туп	GENUINE	0.12	onomatopoeia 'thud'; also 'туп по рамото'	Pratchett title 'Туп!'; machine-translation 'тънък туп'; 'туп' for 'тъп'	subtitles keep half-translated SDH tags '(LOUD туп)' but the word is real	keep
+таб	MIXED	0.28	IT/UI 'tab' (браузърен таб); guitar tab	abbreviations 'таб.' (таблетки, таблица); names (Таб Филдинг, Tab soda, Галакси таб); Tibetan 'таб лам'	web (top, mostly 'таб.' = tablets) dropped	keep
+надя	JUNK	0.85	(possibly archaic 'hope'; no genuine use seen)	personal name Надя (lowercased name in forums; residual sentence-start capitals)	counted rate is tiny residue of a very frequent name; no genuine lowercase sample seen; thin on lowercase	exclude
+елов	MIXED	0.5	'fir' adjective (елов клон, елов лес)	village Елов дол (sentence-start/capital); 'елов певец' typo/garble in subtitles	books (all genuine) dropped	exclude
+силя	JUNK	0.7	dialect/colloquial 'strive, force' (се силя, няма да те силя)	typos for 'сила' ('имаш силя', 'военна силя'); names (Силя Маркула, subtitle Силя)	small counts; thin	exclude
+щур	GENUINE	0.02	'crazy, wild' adjective; dialect 'cricket'	titles (Щур щурец, Щур късмет)		keep
+кауш	GENUINE	0.01	'prison cell'; 'thimble' (rigging)			keep
+зер	GENUINE	0.03	dialect/archaic particle 'for, surely, after all'	German 'sehr' (зер гут)		keep
+емна	GENUINE	0	dialect/colloquial 'set about, rise up, grab'			keep
+плаз	GENUINE	0.24	'sled runner'; lowercase in toponym Свищи плаз	typos for 'план' (web)	wiki (top, Свищи плаз) dropped; web samples both typos	keep
+чеп	GENUINE	0.08	'knot in wood'; slang 'dick, jerk'; idiom 'чеп за зеле'	typo 'чеп' for 'че'		keep
+виги	MIXED	0.27	'Whigs' (British/US party)	subtitle name Виги; garbled 'виги гледаш'	borderline; thin	keep
+лой	GENUINE	0.08	'tallow, suet'	'тром лой' (trompe-l'oeil); names Лой		keep
+фут	MIXED	0.28	'foot' (unit)	'биг фут' (Bigfoot) in forums; names; news 'подкрепя фут'	borderline; forums verdict rests on 2 samples (both 'биг фут')	keep
+глеч	GENUINE	0.02	'glaze, enamel'			keep
+сони	JUNK	0.65	lowercase 'a Sony device' (моето сони)	brand Sony / name Sonny (Сони Корлеоне, Сони Пердю) at sentence start	forums (top, lowercase brand-as-device) dropped	exclude
+кич	GENUINE	0.01	'kitsch'			keep
+кеч	GENUINE	0.05	'pro wrestling'; 'ketch' (boat)	town Кеч (wiki)		keep
+джаф	GENUINE	0.06	onomatopoeia 'woof'	name Джаф Шах; game title 'Нахрани джаф'		keep
+триж	GENUINE	0.01	archaic 'thrice'			keep
+тю	GENUINE	0.2	interjection of vexation 'тю, да му се не види'	French transliteration 'тю некзисте'; typo in web; name Thuot (wiki, scaled)	books (dropped) clearly genuine; web about half junk	keep
+уд	JUNK	0.7	oud (lute; agarwood perfume); archaic 'member/limb'	abbreviation 'уд./мин' (heartbeats), 'уд./час' (watch); truncations 'уд..'; Russian verse; Arabic name 'Ал-уд'	forums and web lowercase dominated by the 'уд.' abbreviation	exclude
+аум	GENUINE	0.2	sacred syllable aum/om, mantras	Aum Shinrikyo cult name	forums (dropped) full of duplicated mantra texts; thin sample	keep
+цър	MIXED	0.4	onomatopoeia (cricket, sizzle); dialect reflex 'цър' of старобълг. чрь	'Цър Джеймс' (Сър typo/username); 'цър квата' split; stutter 'цър… църква'; typo for 'цар'; truncated 'църкви'; character name	news almost all junk	keep
+жид	MIXED	0.37	archaic/pejorative 'Jew'; folk 'giant/evil spirit'	typo for 'вид' (single forum token, weight 1.4); Russian quote 'Я не жид'; name André Gide (I, scaled)	junk share driven by one forum occurrence; otherwise genuine	keep
+фу	MIXED	0.4	interjection of disgust 'фу!'; cat hiss	'кунг фу' split compound (kung fu, Kung Fu Panda); 'изтребители фу' (English 'foo fighters'); Chinese names Фу	verdict hinges on 'кунг фу': counted as genuine loan it would be ~0.15	keep
+ой	GENUINE	0.1	interjection 'ой'; folk-song vocative; Oi! punk genre	OCR 'себе ой' (=си); line fragment in web; names (Ой) in wiki	subtitle split letters 'К ой', 'Т ой' exist but subtitles are dropped	keep
+мър	GENUINE	0.1	onomatopoeia grumbling/purring 'мър-мър'; dialect vocative particle	split 'мър тво' (=мъртво) in subtitles		keep
+пал	JUNK	0.7	stammered speech; (participle 'fallen' not seen)	Hungarian name Pál (Erdős, Teleki, Maléter); 'пей пал' (PayPal); typo 'пал' for 'пак'; machine-translation garbage	wiki lowercase (11 tokens) not sampled; genuine uses barely visible	exclude
+лъх	GENUINE	0.05	'breath, whiff'	song nonsense transliteration in subtitles		keep
+бош	JUNK	0.65	Turkish loan 'empty' ('бош лаф')	Harry Bosch (detective name, sentence starts, books/web/wiki); Hieronymus Bosch; Bosch brand lowercase	books I=4955 still yields I'≈16 vs l=8; brand lowercase in web/forums	exclude
+доя	GENUINE	0.03	verb 'to milk'; breastfeeding 'pump'	name Доя (wiki, scaled)		keep
+дюс	GENUINE	0.05	tennis 'deuce'; slang 'plain, single-colour' (fabric)	name Deuce Bigalow (wiki/subs, scaled)		keep
+кяр	GENUINE	0	'profit, gain'			keep
+дем	MIXED	0.55	Greek municipality 'дем'; dialect 'ден'	abbreviations 'дем.' (демократи, дем. зона); typos 'рожден дем', 'ще ти дем' (=дам); Arabic 'ед дем бед дем'; names Дем	genuine wiki source (5128 Greek-municipality tokens) is dropped, leaving mostly junk	exclude
+уок	GENUINE	0.13	wok (pan); slang 'woke'	lowercase parts of English street names 'Уистириа уок', 'Лонг уок'		keep
+нал	MIXED	0.3	colloquial 'нал’ тъй' (= нали)	name Nala/Nal (Mahabharata) at sentence starts; 'CXа нал' formula; '-нал' fragment; truncation 'ни нал.'	apostrophe forms 'нал’' are counted; genuine colloquial dominates lowercase	keep
+пиш	MIXED	0.3	child talk 'pee'	cut-off words 'пиш...' in subtitles; broken conjugation table in wiki; 'пиш*и' censored; typo 'си пиш' (=пишеш); truncated 'пиш:' (=пише)	forums (child talk, genuine) dropped; subtitle sample only 3 lines	keep
+впия	GENUINE	0	verb 'sink (teeth, gaze) into'			keep
+пуч	GENUINE	0.03	'putsch, coup'	character name Пуч in subtitles (scaled)		keep
+терк	MIXED	0.35	'manner, way' ('по един терк')	Terk (Tarzan character) at subtitle starts; Karachay 'терк су'	books (dropped) fully genuine; tiny counts	keep
+баяч	GENUINE	0	'folk healer, charmer'			keep
+вип	GENUINE	0.17	'VIP' (вип ложа, вип стая)	Russian abbreviation 'вып.'/'вип.' (issue/cohort) in wiki and books		keep
+кюп	GENUINE	0	'large jar'; idiom 'в един кюп'			keep
+бау	GENUINE	0.03	dog bark 'bau'; child talk	'Алпине бау' (company); place name Bow Willow		keep
+клио	JUNK	0.95	(none seen)	car model 'Рено клио' lowercase; muse/character name Clio		exclude
+шуга	GENUINE	0.05	'mange, scabies' (also curse); river slush ice	BTS rapper Suga (wiki, dropped)		keep
+алт	GENUINE	0.12	alto voice; alto sax; alt rock; alt-right	legal abbreviation 'алт.' (алтернатива) in criminal-code citations		keep
+чех	GENUINE	0.08	'a Czech'; dialect 'щях'	goalkeeper Petr Čech, 'Чех Пласт' at sentence starts		keep
+яваш	GENUINE	0.08	Turkish loan 'slowly'	Mansur Yavaş (name) at sentence starts; Turkish sentence in books (dropped)		keep
+наос	GENUINE	0	naos (church/temple nave)	star name Naos (wiki, dropped)		keep
+алюр	GENUINE	0.05	'gait (of horse); manner'	garbled French phrase in subtitles		keep
+вон	MIXED	0.5	Korean won (currency); dialect 'вън'	nobiliary 'von' lowercase (Ларс вон Триер, вон Вайцзекер); names Vaughn, Lindsey Vonn at sentence starts	subtitle lowercase (288) not sampled	exclude
+бег	GENUINE	0.05	Ottoman title 'bey'; colloquial 'бяг' ('удари на бег')	Korean name Бег Ме; prof. Бег	wiki (dropped) also football 'back'	keep
+кюта	GENUINE	0.15	slang 'sit quietly, lie low'	name Кюта at subtitle starts		keep
+мем	GENUINE	0.12	'meme'; Hebrew letter mem; 'ma'am' in translated dialogue	typos 'с мем', 'на мем' (=мен) in forums	'мем'='ma'am' (subtitles, dropped) is translationese	keep
+кир	GENUINE	0.15	Greek honorific 'кир' (кир Георги); 'dirt, grime'	Cyrus (king), Kir Royal, Кир Буличов at sentence starts		keep
+софа	MIXED	0.35	'sofa'; hall in Ottoman house	name Софа at subtitle starts; 'ванилова софа' (likely typo)	books (dropped) fully genuine	keep
+ъхъ	GENUINE	0	interjection 'uh-huh'			keep
+ирит	GENUINE	0.2	'iritis'	Israeli ambassador Irit Lilian	web (dropped) mixes both	keep
+льос	GENUINE	0.14	'loess'	German 'Was ist los'; Spanish 'de los'		keep
+цяр	GENUINE	0.03	'cure, remedy'	typo 'цяр ден' (=цял)		keep
+еня	GENUINE	0.03	idiom 'не ме е еня'	singer Enya (I, scaled to 0)		keep
+тям	MIXED	0.28	archaic dative 'to them' ('и тям подобни')	typos for 'там'/'тях' ('бях тям', 'бил тям', 'в тям')	borderline; genuine fixed phrase dominates	keep
+ней	MIXED	0.6	archaic/dialect 'нея, ней'	typos for 'най'; 'Ней' (= Hey?) at subtitle starts; Neymar, Marshal Ney; Italian 'nei'; Russian 'у ней'	books (dropped) genuine archaic; trimmed sources mostly junk	exclude
+опа	GENUINE	0.02	interjection 'oops/opa'		parliament hits are inside stenographic [[Реплики: ...]] markup but are genuine quotes	keep
+дреб	GENUINE	0.15	'scraps, crumbs'; idiom 'на дреб'	OCR/hyphen splits 'дреб нави', 'дреб ни капчици'		keep
+хай	MIXED	0.45	dialect interjection 'хайде, нека'; slang 'high'; chat greeting 'hi'	'хай тек', 'хай ролер', 'хай стейкс', 'хай бар' (split English compounds); names Hai, Хай Дуонг		keep
+еж	MIXED	0.35	noun 'hedgehog'; dialect imperative 'eat' ('лучец еж')	typos/garble in news ('А еж колегата', 'По еж кохорта'); truncation 'ежегодно'; 'еж.' for 'вж.'; shop name 'Еж и Беж'	news (3/3 samples junk) and ~2/7 of books are junk; wikipedia dropped	keep
+фоб	GENUINE	0.15	'-phobe' used as a standalone word ('ни фил, ни фоб'); trade term FOB ('фоб цени'); key fob	machine-translated web text	FOB is originally an abbreviation but is used here as a lowercase term	keep
+ят	JUNK	0.90	name of the letter yat (ѣ)	suffix '-ят' quoted in grammar notes; ordinal suffix split off digits ('0 - ят ден', '0 ят щат'); slash/hyphen fragments ('осъзнаем/ят', 'известни- ят')	the letter-name use sits mostly in wikipedia (dropped); forums, the heaviest source left, is all junk	exclude
+цап	MIXED	0.50	onomatopoeia 'slap/splash'; call for goats	ЦАП (DAC) abbreviation in lowercase; 'Едип цап' and 'Цап Борис' typos for 'цар'	forums rate rests on 1 hit (an abbreviation): thin	exclude
+пст	GENUINE	0.03	interjection 'psst'	'пст.' meaning P.S.	books (the source that counts) are all the interjection	keep
+чит	MIXED	0.45	chintz fabric; game cheat; 'cheat days'; bird call	character names (Чит) at sentence start; Sanskrit root citation; Turkish place name/word (Чит кая); proto-Bulgarian inscription; garble	names make up roughly half of books and most of subtitles	keep
+туз	GENUINE	0.22	playing-card ace; 'big shot'; small boat (tuzik)	character nickname Туз at sentence start in subtitles; lake Tuz		keep
+нищ	JUNK	0.62	adjective 'poor, destitute' (books, forums)	truncated/typo 'нищ...' for 'нищо' (subtitles, web, news); Church Slavonic quote ('яко нищ и убог есмь')	all subtitle and web samples are 'нищо' cut short	exclude
+гюм	GENUINE	0.03	copper milk/water jug; slang for a clumsy plane	name Гюм Джан Ди (subtitles only, dropped)		keep
+иже	MIXED	0.60	archaic/jocular relative 'who' ('иже нарицаем'); citations of the archaic pronoun	Church Slavonic quotes (Bible, liturgy, hymn title 'Иже херувими', prayer 'иже еси')	borderline JUNK; the word itself is archaic, so most hits are quotations	exclude
+ре	MIXED	0.55	musical note D ('ре минор')	poker 'ре реизна' (re-raise split); hyphenation/OCR fragments ('Доб…ре…', 'ре¬гулаторните', 'дневен ре'); web snippets cut short ('по-добри ре..')	forums (heaviest source after dropping wikipedia) is all fragments; books sample is thin (2/2 junk)	exclude
+фий	GENUINE	0.25	vetch (fodder plant)	character name Фий/Fee at sentence start; French 'Planche des Belles Filles', 'ma petite fille'	news rate comes from 1 French-name hit; borderline	keep
+дис	JUNK	0.85	slang 'diss' (rare)	abbreviation 'дис.' (dissertation, disqualified); transliterated English 'this' ('ин дис моумънт'); prefix '(дис)баланс'; names Dis, Дис Мортал Койл	no example of the musical note D-sharp seen	exclude
+ай	GENUINE	0.25	interjection 'ay, oh'; 'ай сега'	transliterated acronyms ('ай си кю' ICQ, 'ай пи' IP, 'Ай Джи Ен'); English 'Ай уил'; 'Бул ай'	borderline: lowercase forum hits are mostly ICQ/IP	keep
+леш	GENUINE	0.04	carrion; slang 'rotten, awful'	surname Lesch (wikipedia, tiny)		keep
+чим	GENUINE	0.15	turf/sod	Ukrainian text ('Чим далі', machine-translated web); OCR garble in forums	subtitles (dropped) are the 'chim chiminey' song	keep
+рът	MIXED	0.28	ridge (also in place names like 'Енев рът', 'Дебели рът')	OCR/hyphenation splits ('Тигъ рът', 'отгово- рът'); censored 'К*рът'	books sample thin (1 of 2 junk)	keep
+але	GENUINE	0.23	interjection/chant 'allez, come on' ('але але')	names (Але Бернар, Але Хименес); username 'Але&Со'	Italian 'alle' in church names sits in wikipedia (dropped)	keep
+зън	GENUINE	0.23	onomatopoeia 'ding, jingle'	character name Зън at sentence start (subtitles); Tinker Bell 'Зън зън'	forums (dropped) is a children's song	keep
+рило	GENUINE	0.19	snout; tailskid (aviation); past participle of 'рия'	lowercase 'рило родопска' (place name, web spam)		keep
+торя	GENUINE	0.00	verb 'fertilize'	none seen		keep
+мим	GENUINE	0.22	mime artist; mime art	names (Мим, Tolkien character); nickname; fragment 'Мим… брен… хо'	24 sentence-start capitals in wikipedia with no example shown	keep
+димя	GENUINE	0.08	verb 'smoke, give off smoke'	name/vocative 'Димя' (subtitles)		keep
+руен	MIXED	0.55	'руен пот' (streaming sweat); month name (September)	village/municipality Руен, also in lowercase in real-estate spam ('в с руен')	books (genuine) dropped; wikipedia's lowercase hits unseen: thin	exclude
+овне	GENUINE	0.02	ram (diminutive); Aries (zodiac); coin in a Rabelais translation	none seen		keep
+меше	GENUINE	0.14	oak (dialect), also in place names ('Малкото меше'); perch (fish)	typos for 'беше' (subtitles)		keep
+ян	JUNK	0.94	yang (yin and yang)	date abbreviation 'ян.' for 'януари' (forums, web); given name Ян; Indonesian text	forums is all dates	exclude
+ашик	GENUINE	0.10	knucklebone/astragal game; 'lover' (folk song)	names (Ашик Мехмед, В. В. Ашик); village name		keep
+щик	GENUINE	0.03	bayonet	machine translation ('щик лопата', web)		keep
+азер	JUNK	0.62	ethnic Azeri; Azer people of the Sahara	abbreviation 'на азер.:' (language); given names Азер Мирзоев/Меликов; Russian 'Азер.'	borderline	exclude
+пъб	GENUINE	0.03	pub; 'pub player' (gaming)	'газов пъб' typo for 'хъб' (parliament)		keep
+буча	GENUINE	0.03	verb 'roar, rumble' (present and past)	town Bucha (scaled down to almost nothing)		keep
+даул	GENUINE	0.24	large folk drum	names Joseph Daul, character Даул; river name		keep
+виря	GENUINE	0.02	verb 'stick up' ('виря нос')	Sanskrit 'virya' (wikipedia, dropped)		keep
+ноев	GENUINE	0.10	'ноев ковчег' (Noah's ark, figurative)	surname Ноев; company name		keep
+пощя	GENUINE	0.02	verb 'delouse'; dialect past tense 'wanted' ('пощя ми се')	none seen		keep
+папо	MIXED	0.35	child talk 'food'	names Папо (subtitles); Creole song; 'папо Бонифаций' typo for 'папа'		keep
+тупе	GENUINE	0.01	toupee	none seen		keep
+ядна	JUNK	0.80	adjective 'angry, spiteful' (mostly in books, which are dropped)	typos 'ядна и съща' (една), 'кристално ядна' (ясна), 'ме е ядна' (яд на)	forums rate rests on 1 typo: thin	exclude
+пан	MIXED	0.44	Polish/Czech title 'pan' ('пан Туск'); pan flute	names Pan/Peter Pan, publisher Пан, Pan Am; Spanish text; yarn brand		keep
+мод	MIXED	0.58	game mod; mod subculture ('мод/пънк'); mode	web snippets cut short ('мод..' for 'модели'); names Maud/Мод; band 'Депеш мод', brand 'Кристи мод'; 'Мк 0 мод 0'	forums (genuine game mods) dropped	exclude
+апах	GENUINE	0.10	Apache (person)	Apache helicopter as a name		keep
+жак	MIXED	0.30	audio jack/plug; jacket	given name Жак (scaled sentence-start capitals in every source)	borderline	keep
+чиба	GENUINE	0.10	'shoo!' to dogs; slang 'get lost'	Japanese name/place Чиба	subtitles (dropped) are the name	keep
+поен	GENUINE	0.14	participle 'watered'; 'поен лебед/дрозд' (whooper swan, song thrush)	garbled subtitle ('Поен няма да яима'); news garble		keep
+поря	GENUINE	0.20	verb 'cleave, cut through'; 'unstitch'	split 'поря дъчна' (порядъчна)		keep
+клиф	JUNK	0.65	cliff (geographic term)	name Клиф (Cliff Richard etc.); submarine 'Сий клиф'	the 'cliff' sense is in wikipedia (dropped); other sources hold mostly names: thin	exclude
+юта	GENUINE	0.22	jute; Ute people; 'ют' (ship's stern) inflected	names (Utah Jazz, Jutta)		keep
+юк	JUNK	0.95	none seen (dictionary 'bedding niche' absent)	Turkish toponym fragments (Коджа юк, Казаллъ юк); Korean/Occitan names; 'юк' = UK; pseudo-Chinese in books; 'Юк.' = юрисконсулт abbreviation (web, dropped)	wikipedia carries ~65% of weight and is all Turkish place-name parts and names	exclude
+зев	MIXED	0.5	'gaping maw/gap'; medical 'pharynx'; weaving 'shed'	Russian quote (Везувий зев открыл); name Зев бен Шимон; subtitle character Зев	books (dropped) fully genuine; wikipedia (largest kept source) mostly junk; thin sample (7 wiki hits)	exclude
+гоя	MIXED	0.35	dialect 'this'; verb 'fatten'; bitter gourd (goya)	painter Goya; ship name Гоя; subtitle 'Гоя.' lines	subtitles carry ~80% of kept weight; scaled I still ~1/3 of subs count; only one lowercase subs sample	keep
+цум	JUNK	0.95	onomatopoeia in song title only	German nobiliary particle (фон Щайн цум Рехтенщайн); German phrase; ЦУМ store lowercased	kept sources are forums/news/web: all ЦУМ or German	exclude
+фа	GENUINE	0.15	musical note fa (solfege, keys)	'сей фа' split of сейфа; 'над фа...' truncation; garbled news line		keep
+вая	GENUINE	0.15	verb 'sculpt' (1sg)	river/beach/village Вая; Вая квартет; Spanish 'vaya con dios'		keep
+щир	GENUINE	0.02	amaranth plant			keep
+уше	GENUINE	0.03	colloquial/dialect 'ear' (пее на уше, лявото уше); informer; naval lug	none seen	forum (dropped) uses уше for ухо throughout	keep
+лап	JUNK	0.72	interjection 'gulp, snap up'	'лап топ' split of лаптоп; 'лап денс' (lap dance); 'лап.' abbreviation; Vietnamese place Лап Тхат; subtitle names	books genuine but small; subs/wiki/web mostly лап топ	exclude
+ба	MIXED	0.4	interjection 'bah'; singing syllable; slang 'ба ли го'	typo for да/на (Трябва ба се, репортер ба БЛИЦ); names; 'ба.' = бас; Chinese ба гуа; truncated headline	samples thin per source	keep
+вра	MIXED	0.4	verb 'poke, shove (oneself)' (си вра носа)	OCR splits 'вра та' (врата); truncated headlines 'Траянови вра..', 'входната вра...'; obscured insult	subs (dropped) fully genuine	keep
+ас	JUNK	0.62	'ace' (tennis, pilot, master); dialect 'аз' (I)	'гл. ас.' abbreviation (dominant in web); Arabic article in names (Абу Мусаб ас Заркауи, ас салям); foreign song text	borderline; real 'ace' use is common in news (dropped) but abbreviation dominates kept web	exclude
+тас	GENUINE	0.18	'basin, bowl'; hubcap; dialect demonstrative	Dragonlance character Tas; Тас тепе place name; person names		keep
+гну	GENUINE	0.02	gnu (wildebeest)			keep
+лом	GENUINE	0.17	crowbar; mineral fracture; river names (Русенски лом, Черни лом)	town Лом written lowercase (news); 'Горни лом' village; scaled sentence-start town name		keep
+риж	GENUINE	0.03	'red-haired, ginger'			keep
+сея	GENUINE	0.06	verb 'sow'	name Сея Кендри (subs)		keep
+лог	GENUINE	0.22	'log (file)' IT loan; biblical measure	'лог.' abbreviation; 'лог даун' split of lockdown; names Лог (subs, places)	borderline	keep
+лин	MIXED	0.36	fish 'tench'	personal names Лин (Lin, Lynn) even after scaling; 'лин.' abbreviation	lowercase subs (64) uncertain, no sample	keep
+ищца	GENUINE	0	'female plaintiff'			keep
+дум	GENUINE	0.23	onomatopoeia 'boom/thud'; doum palm	Russian quote 'фактов и дум'; truncated 'думи'; name Дум Дуков; news typos	borderline; forum/wiki/news samples are 2 each	keep
+мяу	GENUINE	0.04	onomatopoeia 'meow'	porn film title; stray token in wiki		keep
+жиля	GENUINE	0.01	verb 'sting'; slang 'rob'			keep
+ушат	GENUINE	0.2	'big-eared, eared' (animals, people)	subtitle name/nickname Ушат; keyword spam		keep
+рея	MIXED	0.37	verb 'soar, float' (се рея); sail yard	names Рея (Rhea, characters) at subtitle line start, still ~180 counted after scaling; agency name		keep
+умия	GENUINE	0	verb 'wash' (perfective 1sg)			keep
+валц	GENUINE	0.12	rolling-mill roller; dialect/old 'waltz'	character name Валц; codename		keep
+боа	GENUINE	0.14	boa snake; feather boa	name Боа Розе; Боа Виста		keep
+яхам	GENUINE	0	verb 'ride'			keep
+акче	MIXED	0.4	Ottoman coin akçe	Turkish-language phrases in books/web (Не акче!, дур акче веринис)	thin sample (books 5, web 2)	keep
+узо	GENUINE	0.03	ouzo			keep
+гина	MIXED	0.55	archaic/poetic verb 'perish'	name Гина; typo 'гина' for 'ги на' (repeated subtitle line)	books (dropped) genuine; kept subs mostly junk; wiki/web lowercase unseen	exclude
+дън	GENUINE	0.14	'bottom' in 'дън земя', 'дън душа', 'дън гори'; Scottish 'dun' fort	surname Дън (Dunn, Donne) at sentence start; truncated 'дън..' (дънна)		keep
+морз	GENUINE	0.17	Morse code (по морз); berry drink (морс variant)	Inspector Morse / Samuel Morse names	subs (dropped) mostly names	keep
+пиля	GENUINE	0.08	verb 'file'; 'nag' (пиля на главата)	name Piglia (Пиля)		keep
+уф	GENUINE	0.01	interjection 'ugh/phew'; dialect preposition			keep
+рипс	MIXED	0.4	rep fabric	sci-fi coined words/alien language in books (рипс пхън тхан); surname Rips	thin; two sci-fi books drive the junk	keep
+шаря	GENUINE	0.12	verb 'rummage, roam; paint patterns'	Russian town Шаря; typo		keep
+зъбя	GENUINE	0.03	verb 'snarl'; dialect 'teeth'			keep
+теля	JUNK	0.82	dialect 'wire' (Все по теля)	word splits (прия теля, предава теля, Наема¬теля soft hyphen); OCR garble	forums and books mostly split fragments of -теля nouns	exclude
+паж	GENUINE	0.05	page (servant); tarot Page card			keep
+куц	GENUINE	0.02	'lame'			keep
+иден	JUNK	1	none seen	splits/typos: 'всек иден', 'онз иден', 'рождения иден' (ѝ ден), 'още иден' (един); 'иден.' abbreviation; Yiddish word; name Eden	every sample is junk	exclude
+чоха	GENUINE	0.05	broadcloth; Caucasian chokha coat	place name Чоха Занбил		keep
+пул	GENUINE	0.12	pool (fund, resources); checker/game piece	names Пул (Poole, surname); Nord Pool		keep
+сеяч	GENUINE	0.01	'sower'			keep
+крин	GENUINE	0.24	lily (poetic/biblical)	village Крин; criminal boss name	borderline; news rate nonzero with l0/I0 in counts	keep
+цъ	GENUINE	0.05	interjection 'tsk' (disapproval/negation); letter name of Ц	name Cixi (Цъ Си; wiki, mostly scaled away)	forums (dropped top source) all genuine	keep
+яз	JUNK	0.72	dialect 'I' (=аз); noun 'weir/dam' (books)	abbreviation 'яз.' for язовир (news/web/wiki/forums/parliament); typos of аз/из; name Yaz	books (mostly genuine) is the dropped top source	exclude
+ом	MIXED	0.50	unit ohm; sacred syllable Om	names (Om Prakash, Pratchett's god Om, Korean Ом Ги-джун); Sanskrit mantra text; brand Dior Homme	counted books/subtitles weight largely names	exclude
+ар	JUNK	0.78	unit 'are' (100 m2); ар деко / ар нуво	spelled-out letters 'пи ар' (PR), 'пи си ар' (PCR), 'ар енд би'; abbreviation 'ар.' (arranger); elvish/English text; Dota mode 'ар'; names	genuine unit uses mostly in wikipedia, which is dropped	exclude
+тц	GENUINE	0.03	interjection 'tsk'/negation			keep
+кец	GENUINE	0.08	sneaker	pun 'New кец on the блок'; unclear 'Висок кец'		keep
+гиг	GENUINE	0.24	gig (concert); captain's gig (boat)	character name Гиг (subtitles); truncated 'гигант' in news headline ('в нов гиг..'); Gig Harbor/Guigues (wiki, dropped)	borderline	keep
+хам	MIXED	0.43	'boor'; onomatopoeia 'chomp'; Ham tribe	names (Ham, Hamm city, Hammer); typos of хем/храм; mantra syllable; pizza name	lowercase samples thin	keep
+гюл	GENUINE	0.17	rose (Turkish loan, archaic/dialect)	names (Abdullah Gül, Gül characters); toponym Гюл бунар		keep
+лис	MIXED	0.55	'bald'	names (Lis, river Lys); fragments ('лис е' = ли се, 'Крип...лис'); unclear jargon	samples thin	exclude
+рия	JUNK	0.85	verb 'root/dig' (not seen in samples)	name Riya/Ria; ordinal suffix split ('2-рия'); hyphenation 'Бълга- рия'; censored 'ди*рия'		exclude
+кър	GENUINE	0.24	field/open country; children's game 'кър'	Turkish toponyms (Кър чешме, Сарай кър, ачик кър); name Kerr; truncation 'кър...'	borderline	keep
+рат	MIXED	0.55	archaic 'army/host'; dialect 'брат'	name Rat; censored 'се*рат'; hyphenation 'стимули- рат'; garbled fragments (forums)	forums only l=3 but weight 1.4	exclude
+дож	GENUINE	0.05	doge; dialect 'rain'	typo 'дож момента' (=до)		keep
+мях	GENUINE	0.17	bellows/wineskin (variant of мех)	typo of 'бях' (subtitles) and 'мен' (forums)		keep
+сач	GENUINE	0.03	clay baking pan	name Sach (subtitles, scaled)		keep
+хап	GENUINE	0.15	pill ('горчив хап'); bite	character name Hap (subtitles sentence-start)		keep
+сой	GENUINE	0.09	lineage, breed, kind	typo ('сой смята' = той)		keep
+пис	MIXED	0.53	cat call 'пис-пис'	abbreviation '(пис.)' = writer in comic credits (wikipedia); fragments of писменост/писал; Manneken Pis	genuine subtitle uses are the dropped top source	exclude
+лимб	MIXED	0.30	limb (astronomy, instrument dial); eye limbus	mistranslation of 'lobe' (пневмония на горния лимб); 'limbo' misuse	thin	keep
+ехе	GENUINE	0.03	interjection	'.exe' file extension in Cyrillic (forums, dropped)		keep
+нищя	GENUINE	0.05	verb 'pick apart/analyse'; noun 'thread'	possible typo ('исках да нищя')		keep
+мех	MIXED	0.27	bellows/wineskin; 'meh' interjection (subtitles)	fragments ('водните мех..' = мехурчета); abbreviation 'мех част'; mecha	borderline, small web sample	keep
+биба	GENUINE	0.22	baby-bottle teat/pacifier (child talk); dialect 'turkey'	name Biba (subtitles); Neville's stuffed-nose speech (books)	forums (genuine) dropped	keep
+баля	GENUINE	0.05	bale/heap (colloquial); child babble 'люля баля'	Ottoman 'баля' (upper) in toponyms - wikipedia only, dropped	very few counted hits	keep
+фес	GENUINE	0.10	fez	city Fez (wiki/web sentence-start)		keep
+изуй	GENUINE	0.00	imperative 'take off (shoes)'; idiom 'на изуй гащи'			keep
+деус	JUNK	0.62	set phrase 'деус екс махина'	transliterated Latin quotes; Portuguese; book title 'Хомо деус'; product name Deus		exclude
+бет	JUNK	0.76	poker 'bet' (forums, dropped)	name Beth; betting brands ('Палмс бет', 'Уин бет', bet-bg)		exclude
+кур	GENUINE	0.08	vulgar 'penis'	abbreviation 'кур.' (курортен комплекс); place Kur Yut	much web is porn-site text but genuine word use	keep
+кен	MIXED	0.37	beverage can; aikido sword (jargon)	name Ken		keep
+лафя	GENUINE	0.00	slang 'chat'			keep
+зрим	GENUINE	0.00	'visible' (poetic)			keep
+тюл	GENUINE	0.02	tulle	town Tulle (wiki)		keep
+пуф	GENUINE	0.02	onomatopoeia 'poof'; pouf (ottoman)			keep
+чет	MIXED	0.41	'count' ('нямат чет')	name Chet; weekday abbreviation 'чет' (Thursday) in timestamps/schedules; censored 'брат*чет'	forum timestamps sit in the dropped top source	keep
+феод	GENUINE	0.00	fief		subs once false-friend 'feud'	keep
+вран	GENUINE	0.03	jet-black (horse)	place Вран камък		keep
+лъст	GENUINE	0.12	archaic 'deceit'; lust	character Lust (Fullmetal Alchemist), contestant name		keep
+туше	GENUINE	0.10	touché; piano touch; digital exam	personal name Туше (wiki)		keep
+пъп	GENUINE	0.05	navel	misuse for 'pimple'		keep
+пер	MIXED	0.56	peer (nobleman)	abbreviation 'пер.' (translation, Russian bibliographies); Italian 'per' in names; English 'per'; Latin 'пер капита'; name Per; fragments		exclude
+орк	GENUINE	0.22	orc	abbreviation 'орк.' for оркестър (news/web/forums; wiki dropped)	borderline	keep
+ачик	GENUINE	0.05	Turkish loan 'openly, clearly'	Turkish phrase 'ачик кър'		keep
+пъча	GENUINE	0.15	'се пъча' strut	-	most book hits are Herbert's alien sound 'Пъча, пъча' - counted as onomatopoeia	keep
+тъч	GENUINE	0.03	touchline/throw-in; touchscreen			keep
+ода	GENUINE	0.16	ode; child talk 'вода'	name Oda; fragments/typos ('правто ода', 'Бялата ода')		keep

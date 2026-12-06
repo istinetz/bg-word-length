@@ -1,0 +1,29 @@
+{
+ "source": "news",
+ "part": "leipzig_bul_newscrawl_2011_1M",
+ "inputs": [
+  "-"
+ ],
+ "fmt": "tsvcol",
+ "chars_read": 105295363,
+ "docs_read": 1000000,
+ "dedup_paragraphs": 0,
+ "dedup_chars": 0,
+ "mixed_case_tokens_dropped": 16946,
+ "prunes": 0,
+ "types": 335088,
+ "lexicon_filter": true,
+ "min_coverage": 0.5,
+ "seconds": 44,
+ "docs_in": 1000000,
+ "docs_kept": 998258,
+ "chunks": 16969091,
+ "docs_foreign_letters": 1725,
+ "chunks_foreign_letters": 40594,
+ "docs_low_coverage": 17,
+ "chunks_low_coverage": 340,
+ "tokens": 16314829,
+ "url": "https://downloads.wortschatz-leipzig.de/corpora/bul_newscrawl_2011_1M.tar.gz",
+ "desc": "Leipzig Corpora Collection bul_newscrawl_2011_1M (Bulgarian news sentences, 1M sentences)",
+ "license": "CC BY 4.0"
+}

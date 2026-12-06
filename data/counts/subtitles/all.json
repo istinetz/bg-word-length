@@ -1,0 +1,30 @@
+{
+ "source": "subtitles",
+ "part": "all",
+ "inputs": [
+  "-"
+ ],
+ "fmt": "lines",
+ "chars_read": 3632402120,
+ "docs_read": 127386485,
+ "dedup_paragraphs": 0,
+ "dedup_chars": 0,
+ "mixed_case_tokens_dropped": 180426,
+ "prunes": 0,
+ "types": 1326407,
+ "lexicon_filter": true,
+ "min_coverage": 0.5,
+ "seconds": 1529,
+ "docs_in": 127386485,
+ "docs_kept": 126997764,
+ "chunks": 647863587,
+ "docs_foreign_letters": 16939,
+ "chunks_foreign_letters": 132234,
+ "docs_empty": 366475,
+ "docs_low_coverage": 5307,
+ "chunks_low_coverage": 82304,
+ "tokens": 625968644,
+ "url": "https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2024/mono/bg.txt.gz",
+ "desc": "OpenSubtitles v2024 (OPUS), Bulgarian monolingual",
+ "license": "OPUS / opensubtitles.org terms"
+}

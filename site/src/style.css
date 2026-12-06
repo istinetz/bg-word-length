@@ -1,0 +1,220 @@
+  /* Shares its look with /charts/elevation-population. */
+  :root { --bg:#f7f4ec; --ink:#2a2622; --muted:#5f5850; --grid:#e7e1d4; --axis:#9a9284; --line:#ddd4c1;
+          --paper:#fffdf8; --hover:#f2ece0; --hover-line:#cdbfa6; --long:#2f6db3; --short:#d4632a; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink); }
+  body { font:15px/1.4 "Avenir Next", Avenir, "Nunito Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+         -webkit-text-size-adjust:100%; }
+  button { font:inherit; color:inherit; }
+  main { max-width:1100px; margin:0 auto; padding:28px 24px 24px; }
+  h1 { font:400 clamp(28px, 4.4vw, 42px)/1.08 "Iowan Old Style", "Source Serif 4", Palatino, Georgia, serif;
+       letter-spacing:-0.005em; margin:0 0 16px; }
+  /* One control row: search, dictionary size, label pills, view switches. */
+  .toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:10px 20px; margin:0 0 12px; font-size:13px; }
+  .search { position:relative; flex:0 0 260px; }
+  .search input { width:100%; height:34px; padding:0 10px; font:inherit; font-size:14px; color:var(--ink);
+                  background:var(--paper); border:1px solid var(--line); border-radius:6px; }
+  #suggest { position:absolute; top:calc(100% + 4px); left:0; min-width:100%; width:max-content; max-width:min(440px, 92vw);
+             margin:0; padding:4px 0; list-style:none; background:var(--paper); border:1px solid var(--line); border-radius:8px;
+             box-shadow:0 6px 18px rgba(42,38,34,.12); z-index:5; }
+  #suggest[hidden] { display:none; }
+  #suggest li { display:flex; align-items:baseline; gap:8px; padding:6px 12px; cursor:pointer; white-space:nowrap; }
+  #suggest li[aria-selected=true], #suggest li:hover { background:var(--hover); }
+  #suggest li i { width:8px; height:8px; border-radius:50%; flex:none; align-self:center; }
+  #suggest li span { min-width:0; overflow:hidden; text-overflow:ellipsis; }
+  #suggest li span:first-of-type { flex:0 1 auto; }
+  #suggest .sub { flex:0 3 auto; min-width:6em; color:var(--muted); font-size:12.5px; }
+  /* Labeled words: one line that never grows. As many pills as fit (newest first), then "+N more",
+     which lists every label; so adding labels never pushes the chart down. */
+  .pills { display:flex; flex-wrap:nowrap; align-items:center; gap:6px; flex:1 1 0; min-width:0; }
+  .pills .pill { flex:none; }
+  .pills [hidden] { display:none !important; }
+  .more-wrap { position:relative; flex:none; }
+  .more { height:28px; padding:0 11px; font-size:13px; background:var(--paper); border:1px solid var(--line);
+          border-radius:999px; cursor:pointer; white-space:nowrap; }
+  .more:hover, .more[aria-expanded=true] { background:var(--hover); border-color:var(--hover-line); }
+  .pill-menu { position:absolute; top:calc(100% + 4px); left:0; z-index:6; min-width:210px; max-height:min(60vh, 420px);
+               overflow-y:auto; padding:4px 0; background:var(--paper); border:1px solid var(--line); border-radius:8px;
+               box-shadow:0 6px 18px rgba(42,38,34,.12); }
+  .pill-menu[hidden] { display:none; }
+  .pill-menu .item { display:flex; align-items:center; }
+  .pill-menu .item:hover { background:var(--hover); }
+  .pill-menu .item .name { flex:1; display:flex; align-items:center; gap:8px; padding:5px 4px 5px 12px; background:none;
+                           border:0; cursor:pointer; text-align:left; font-size:13.5px; white-space:nowrap; }
+  .pill-menu .item .name i { width:8px; height:8px; border-radius:50%; flex:none; }
+  .pill-menu .item .x { width:30px; height:28px; background:none; border:0; color:var(--muted); font-size:16px; cursor:pointer; }
+  .pill-menu .item .x:hover { color:var(--ink); }
+  .pill-menu .foot { border-top:1px solid var(--grid); margin-top:4px; padding:6px 12px 3px; }
+  .tools { display:flex; gap:6px; flex:none; margin-left:auto; }
+  .pill { display:inline-flex; align-items:center; gap:6px; height:28px; padding:0 4px 0 10px;
+          background:var(--paper); border:1px solid var(--line); border-radius:999px; }
+  .pill:hover { background:var(--hover); border-color:var(--hover-line); }
+  .pill button { background:none; border:0; padding:0; height:100%; display:inline-flex; align-items:center; gap:6px; cursor:pointer; }
+  .pill i { width:8px; height:8px; border-radius:50%; flex:none; }
+  .pill .x { width:22px; justify-content:center; font-size:16px; color:var(--muted); }
+  .pill .x:hover { color:var(--ink); }
+  .pill.away { opacity:.45; }
+  .clear { background:none; border:0; padding:0 4px; color:var(--muted); cursor:pointer;
+           text-decoration:underline; text-underline-offset:2px; }
+  .pills > .clear { flex:none; white-space:nowrap; }
+  .clear:hover { color:var(--ink); }
+  /* Messages (from search) float over the top of the chart, so they never move anything. */
+  #msg { position:absolute; top:6px; left:50%; transform:translateX(-50%); z-index:4; max-width:min(560px, 92%);
+         margin:0; padding:6px 12px; font-size:13px; color:#a9421a; background:var(--paper);
+         border:1px solid var(--line); border-radius:8px; box-shadow:0 2px 10px rgba(42,38,34,.10); text-align:center; }
+  #msg:empty { display:none; }
+  .chart { position:relative; width:100%; }
+  /* One finger scrolls the page (the browser handles it); two-finger gestures go to the chart. */
+  .chart canvas { display:block; width:100%; touch-action:pan-x pan-y; cursor:crosshair; }
+  .chart canvas.grab { cursor:grabbing; }
+  /* Hover layer: the ring under the pointer, drawn without repainting the chart beneath. */
+  .chart #hov { position:absolute; left:0; top:0; pointer-events:none; }
+  .tool { height:28px; padding:0 12px; display:inline-flex; align-items:center; gap:5px; font-size:13px;
+          background:var(--paper); border:1px solid var(--line); border-radius:999px; cursor:pointer; }
+  .tool:hover { background:var(--hover); border-color:var(--hover-line); }
+  .tool[hidden] { display:inline-flex; visibility:hidden; }  /* keeps its space: nothing shifts */
+  .tool[aria-pressed=false] { color:var(--muted); }
+  .tool .check { width:10px; text-align:center; }
+  .nudge { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none;
+           padding:0 24px; text-align:center; font-size:18px; color:#fff; background:rgba(42,38,34,.42);
+           opacity:0; transition:opacity .25s; z-index:3; }
+  .nudge.show { opacity:1; }
+  /* Placed with a transform from the pointer position on every move (see placeTip). */
+  .tip { position:absolute; left:0; top:0; will-change:transform; pointer-events:none; display:none; z-index:2; min-width:190px; max-width:280px;
+         padding:8px 11px; font-size:13px; line-height:1.45; background:var(--paper); border:1px solid var(--line);
+         border-radius:6px; box-shadow:0 2px 10px rgba(42,38,34,.10); }
+  .tip .name { font-weight:600; font-size:15px; overflow-wrap:anywhere; }
+  .tip .place { display:flex; align-items:center; gap:6px; margin-bottom:3px; color:var(--muted); }
+  .tip .place i { width:9px; height:9px; border-radius:50%; flex:none; }
+  .tip .row { display:flex; justify-content:space-between; gap:14px; }
+  .tip .row b { font-weight:600; font-variant-numeric:tabular-nums; }
+  .tip .tag { margin-top:4px; font-size:12px; color:var(--muted); }
+  .tip .m { color:var(--muted); }
+  .tip.wide { max-width:min(400px, calc(100vw - 32px)); }
+  /* The verdict's key words in the chart's colours: blue for longer, orange for shorter. The text
+     orange is darker than the dots' so it reads as well as the blue (5.0:1 vs 5.2:1 on the tooltip). */
+  .tip .verdict { color:var(--muted); margin-bottom:3px; white-space:nowrap; }
+  .tip .verdict b { font-weight:600; }
+  .tip .verdict .long { color:var(--long); }
+  .tip .verdict .short { color:#b4501f; }
+  /* Word tooltips all share one width, fitted to the longest verdict, so they don't change size
+     as you move between words. */
+  .tip.word { width:min(260px, calc(100vw - 32px)); max-width:none; }  /* the average line's one-sentence tooltip */
+  /* The words furthest from the line, among those in view. */
+  /* Explore: two range sliders (length, frequency) choose a region of the chart; the lists show
+     the words in it furthest from the line, in boxes that scroll on their own. */
+  .explore { margin-top:18px; }
+  .filters { display:grid; grid-template-columns:1fr 1fr auto; gap:6px 32px; align-items:end; margin-bottom:12px; }
+  .range .head { display:flex; justify-content:space-between; gap:12px; font-size:13px; margin-bottom:2px; }
+  .range .head b { font-weight:500; }
+  .range .head output { color:var(--muted); font-variant-numeric:tabular-nums; text-align:right; }
+  .fside { display:flex; align-items:center; height:30px; }
+  .familiar { display:flex; align-items:center; gap:6px; font-size:13px; white-space:nowrap; cursor:pointer; }
+  .familiar input { accent-color:var(--ink); margin:0; }
+  .fside { gap:14px; }
+  #freset[hidden] { display:inline; visibility:hidden; }  /* keeps its space: nothing shifts */
+  .dual { position:relative; height:30px; --thumb:16px; }
+  .dual .track, .dual .fill { position:absolute; top:50%; height:3px; margin-top:-1.5px; border-radius:2px; }
+  .dual .track { left:calc(var(--thumb) / 2); right:calc(var(--thumb) / 2); background:var(--grid); }
+  .dual .fill { background:var(--axis); }
+  .dual input { position:absolute; left:0; top:0; width:100%; height:100%; margin:0; background:none;
+                pointer-events:none; -webkit-appearance:none; appearance:none; outline:none; }
+  .dual input::-webkit-slider-runnable-track { background:none; height:100%; }
+  .dual input::-moz-range-track { background:none; }
+  .dual input::-webkit-slider-thumb { -webkit-appearance:none; pointer-events:auto; width:var(--thumb); height:var(--thumb);
+    margin-top:calc((30px - var(--thumb)) / 2); border-radius:50%; background:var(--paper); border:1px solid var(--axis);
+    box-shadow:0 1px 2px rgba(42,38,34,.12); cursor:grab; }
+  .dual input::-moz-range-thumb { pointer-events:auto; width:var(--thumb); height:var(--thumb); border-radius:50%;
+    background:var(--paper); border:1px solid var(--axis); box-shadow:0 1px 2px rgba(42,38,34,.12); cursor:grab; }
+  .dual input:focus-visible::-webkit-slider-thumb { outline:2px solid var(--axis); outline-offset:2px; }
+  .dual input:focus-visible::-moz-range-thumb { outline:2px solid var(--axis); outline-offset:2px; }
+  .ltabs { display:none; }
+  .lists { display:grid; grid-template-columns:1fr 1fr; gap:4px 32px; }
+  .lists h2 { display:flex; align-items:center; gap:7px; margin:0 0 4px; font-size:13px; font-weight:600; }
+  .lists h2 i { width:9px; height:9px; border-radius:50%; flex:none; }
+  .lists .box { height:calc(16 * 27px); overflow-y:auto; border-top:1px solid var(--grid);
+                scrollbar-width:thin; scrollbar-color:#cdbfa6 transparent; }
+  .lists .box::-webkit-scrollbar { width:6px; }
+  .lists .box::-webkit-scrollbar-thumb { background:#cdbfa6; border-radius:3px; }
+  .lists .box[data-empty]::after { content:attr(data-empty); display:block; font-size:13px; color:var(--muted); padding:8px 4px; }
+  .lists table { width:100%; border-collapse:collapse; font-size:13px; }
+  .lists td { padding:3px 4px; border-bottom:1px solid var(--grid); }
+  .lists td:first-child { overflow-wrap:anywhere; }
+  .lists td.n { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .lists tr { cursor:pointer; }
+  .lists tr:hover td { background:var(--hover); }
+  /* Words labeled on the chart: marked in the lists; clicking again removes the label. */
+  .lists tr.on td { background:#efe6d3; }
+  .lists tr.on td:first-child { font-weight:600; }
+  footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px 16px; margin-top:14px;
+           font-size:13px; color:var(--muted); }
+  footer a { color:inherit; text-decoration:none; }
+  footer a:hover { text-decoration:underline; }
+  .source { background:none; border:0; padding:0; color:inherit; font-size:inherit; cursor:pointer; text-align:left; }
+  .source:hover { color:var(--ink); text-decoration:underline; text-underline-offset:2px; }
+  /* Methodology modal: a fixed header (title, byline, close) over a scrolling body. Equal gaps
+     to the screen edge on every side; the scroller is inset so its bar clears the round corners. */
+  #method { --gap:24px; width:min(640px, calc(100% - 2 * var(--gap))); max-width:none;
+            max-height:calc(100dvh - 2 * var(--gap)); margin:auto; padding:0; overflow:hidden; color:var(--ink);
+            background:var(--paper); border:1px solid var(--line); border-radius:10px;
+            box-shadow:0 12px 40px rgba(42,38,34,.18); font-size:14.5px; line-height:1.5; }
+  #method[open] { display:flex; flex-direction:column; }
+  #method::backdrop { background:rgba(42,38,34,.35); }
+  #method .head { position:relative; flex:none; padding:20px 56px 12px 28px; border-bottom:1px solid transparent;
+                  transition:border-color .15s; }
+  #method.scrolled .head { border-bottom-color:var(--line); }
+  #method h2 { font:400 28px/1.1 "Iowan Old Style", "Source Serif 4", Palatino, Georgia, serif; margin:0; }
+  #method .byline { margin:4px 0 0; font-size:13px; color:var(--muted); }
+  #method .close { position:absolute; top:14px; right:14px; width:32px; height:32px; padding:0; font-size:22px; line-height:1;
+                   color:var(--muted); background:none; border:0; border-radius:6px; cursor:pointer; }
+  #method .close:hover { color:var(--ink); background:var(--hover); }
+  #method .body { flex:1 1 auto; min-height:0; overflow-y:auto; margin:0 6px 10px 0; padding:4px 22px 10px 28px;
+                  scrollbar-width:thin; scrollbar-color:#cdbfa6 transparent; }
+  #method .body:focus { outline:none; }
+  #method .body::-webkit-scrollbar { width:6px; }
+  #method .body::-webkit-scrollbar-track { background:transparent; }
+  #method .body::-webkit-scrollbar-thumb { background:#cdbfa6; border-radius:3px; }
+  #method h3 { font-size:15px; font-weight:600; margin:14px 0 6px; }
+  #method p { margin:0 0 8px; }
+  #method ul { margin:0 0 8px; padding-left:20px; }
+  #method li { margin-bottom:6px; }
+  #method b { font-weight:600; }
+  #method a { color:inherit; text-underline-offset:2px; }
+  @media (max-width:640px) {
+    #method { --gap:12px; font-size:14px; }
+    #method .head { padding:16px 52px 10px 18px; }
+    #method .close { top:10px; right:10px; }
+    #method .body { padding:4px 14px 8px 18px; }
+    #method h2 { font-size:24px; }
+  }
+
+  /* Standard Cyrillic letterforms in the serif headings too (no Bulgarian "locl" forms), matching
+     the sans-serif chart labels. After the font shorthands, which reset it. */
+  h1, #method h2 { font-feature-settings:"locl" 0; }
+
+  :is(.pill button, .clear, .tool, .source, #method .close):focus-visible
+    { outline:2px solid var(--axis); outline-offset:2px; border-radius:999px; }
+
+  @media (pointer:coarse) { .search input { font-size:16px; } }  /* 16px: iOS won't zoom the page on focus */
+  @media (max-width:640px) {
+    main { padding:16px 14px 20px; }
+    h1 { font-size:min(6.1vw, 42px); margin-bottom:12px; }
+    .toolbar { gap:10px 8px; margin-bottom:10px; }
+    .search { flex:1 1 100%; }
+    .search input { height:38px; font-size:16px; }
+    .filters { grid-template-columns:1fr; gap:10px; }
+    .fside { height:auto; }
+    .dual { --thumb:22px; height:36px; }
+    .dual input::-webkit-slider-thumb { margin-top:calc((36px - var(--thumb)) / 2); }
+    /* One list at a time, chosen by tabs. */
+    .ltabs { display:flex; gap:6px; margin-bottom:8px; }
+    .ltabs button { height:30px; padding:0 14px; font-size:13px; background:var(--paper); border:1px solid var(--line);
+                    border-radius:999px; cursor:pointer; color:var(--muted); }
+    .ltabs button[aria-selected=true] { color:var(--ink); border-color:var(--ink); }
+    .lists { grid-template-columns:1fr; }
+    .lists[data-tab=long] .short-list, .lists[data-tab=short] .long-list { display:none; }
+    .lists h2 { display:none; }
+    /* Labels get a line of their own (with the view switches at its end), present even when
+       empty, so the first label doesn't move the chart. */
+    .pills { flex:1 1 100%; }
+  }

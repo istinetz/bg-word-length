@@ -1,0 +1,98 @@
+{
+  "source": {
+    "name": "rechnik.chitanka.info database dump (Речко) - word forms generated from IDI Spell Checker / bgOffice data",
+    "url": "https://rechnik.chitanka.info/db.sql.gz",
+    "dump_last_modified": "2013-10-22",
+    "dump_sha256": "83e588c8fdf06e86ac7346afeb52682eb16ec599944162d7212594fe1987eeda",
+    "upstream": "bgOffice project, http://bgoffice.sourceforge.net/ (word data under GNU GPL v2 or later)",
+    "license": "GPL (bgOffice-derived word data); the dump itself carries no separate license statement",
+    "code": "https://github.com/chitanka/rechko"
+  },
+  "rows": 1144676,
+  "lemmas": 108695,
+  "distinct_lemma_strings": 108128,
+  "distinct_forms": 1116452,
+  "rows_by_pos": {
+    "verb": 648485,
+    "noun": 246001,
+    "adj": 241690,
+    "other": 4665,
+    "adv": 2755,
+    "num": 601,
+    "pron": 227,
+    "part": 91,
+    "interj": 75,
+    "prep": 66,
+    "conj": 20
+  },
+  "lemmas_by_pos": {
+    "noun": 56151,
+    "adj": 27232,
+    "verb": 17504,
+    "other": 4665,
+    "adv": 2755,
+    "num": 95,
+    "part": 91,
+    "interj": 75,
+    "prep": 66,
+    "pron": 41,
+    "conj": 20
+  },
+  "rows_by_tag": {
+    "refl": 17532,
+    "colloquial": 11308,
+    "obsolete": 2147,
+    "pejorative": 1290,
+    "dialect": 944,
+    "vulgar": 240,
+    "bookish": 21,
+    "vernacular": 6
+  },
+  "kept_lemmas_by_source_origin": {
+    "idi": 72619,
+    "eurodict": 24787,
+    "onlinerechnik": 9308,
+    "bgoffice": 2437,
+    "user": 12
+  },
+  "source_counts": {
+    "words": 119678,
+    "word_types": 399,
+    "derivative_form_rows": 4013667
+  },
+  "lemmas_without_stored_forms_generated_from_rules": [
+    "жълтея се",
+    "затичам се",
+    "зеленея се",
+    "извирам се",
+    "кръстя се",
+    "помина се",
+    "съм"
+  ],
+  "lemmas_without_stored_forms_kept_as_base_only": 7908,
+  "dropped_lemmas_by_reason": {
+    "proper noun (name_* type)": 8399,
+    "no valid single-word form (hyphenated / multiword headword)": 1711,
+    "proper noun (capitalised headword)": 208,
+    "bound morpheme (prefix/suffix)": 187,
+    "deleted in source": 10
+  },
+  "dropped_form_rows_by_reason": {
+    "multiword (analytic tense / clitic)": 2546729,
+    "_duplicate (form, lemma, pos) merged": 312721,
+    "hyphen": 11042,
+    "proper noun (name_* type)": 10951,
+    "proper noun (capitalised headword)": 958,
+    "placeholder": 721,
+    "bound morpheme (prefix/suffix)": 187,
+    "_fixed_latin_homoglyph (kept)": 66,
+    "lemma deleted in source": 10
+  },
+  "notes": [
+    "Key is (form, lemma, pos): homographic lemmas with different POS (e.g. чета noun / чета verb) give separate rows.",
+    "Reflexive headwords 'X се' / 'X си' are stored with lemma X and tag 'refl'.",
+    "Usage tags (obsolete, colloquial, ...) are derived heuristically from the definition text and only cover headwords that have a definition.",
+    "Comparative/superlative forms (по-/най-) are not in the source.",
+    "Rows whose key starts with '_' in dropped_form_rows_by_reason are informational (not dropped)."
+  ]
+}

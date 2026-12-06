@@ -1,0 +1,29 @@
+{
+ "source": "web",
+ "part": "fineweb",
+ "inputs": [
+  "-"
+ ],
+ "fmt": "jsonl",
+ "chars_read": 1858621953,
+ "docs_read": 546361,
+ "dedup_paragraphs": 0,
+ "dedup_chars": 0,
+ "mixed_case_tokens_dropped": 194032,
+ "prunes": 0,
+ "types": 1539422,
+ "lexicon_filter": true,
+ "min_coverage": 0.5,
+ "seconds": 588,
+ "docs_in": 546361,
+ "docs_kept": 544641,
+ "chunks": 289821094,
+ "docs_low_coverage": 551,
+ "chunks_low_coverage": 217181,
+ "docs_foreign_letters": 1169,
+ "chunks_foreign_letters": 883491,
+ "tokens": 272550808,
+ "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+ "desc": "FineWeb-2 Bulgarian (bul_Cyrl), evenly sampled row groups",
+ "license": "ODC-By 1.0"
+}

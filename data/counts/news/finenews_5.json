@@ -1,0 +1,30 @@
+{
+ "source": "news",
+ "part": "finenews_5",
+ "inputs": [
+  "-"
+ ],
+ "fmt": "jsonl",
+ "chars_read": 284545320,
+ "docs_read": 147606,
+ "dedup_paragraphs": 343195,
+ "dedup_chars": 39660695,
+ "mixed_case_tokens_dropped": 31791,
+ "prunes": 0,
+ "types": 421198,
+ "lexicon_filter": true,
+ "min_coverage": 0.5,
+ "seconds": 99,
+ "docs_in": 147606,
+ "docs_kept": 146093,
+ "chunks": 43639320,
+ "docs_low_coverage": 329,
+ "chunks_low_coverage": 120580,
+ "docs_empty": 914,
+ "docs_foreign_letters": 270,
+ "chunks_foreign_letters": 75762,
+ "tokens": 39579428,
+ "url": "https://huggingface.co/datasets/ksolovev/fine-news",
+ "desc": "fine-news (Common Crawl News, cleaned and deduplicated), Bulgarian (bul_Cyrl), months 2024-11..2025-12, 14 parquet files (batch 5), spam hosts dropped, repeated paragraphs (30+ chars) counted once",
+ "license": "No dataset-wide text license: article text remains under publishers' copyright; INFINI-NEWS terms restrict bulk text to academic research (only aggregate counts used here)"
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Думи, твърде дълги или къси за честотата си</title>
+<meta name="description" content="Интерактивна графика на българските думи по дължина и честота.">
+<!-- Nunito Sans and Source Serif 4 (SIL OFL 1.1) stand in for Avenir Next and Iowan Old Style where those
+     aren't installed (Windows, Android). Inlined so the page is one file that works offline. -->
+<style>
+{{FONTS}}
+</style>
+<style>
+{{STYLE}}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title" data-t="title">Думи, твърде дълги или къси за честотата си</h1>
+  <div class="toolbar">
+    <div class="search">
+      <input id="search" type="search" placeholder="Търсене на дума…" data-ta="placeholder:searchPlaceholder" autocomplete="off" spellcheck="false"
+             autocapitalize="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest">
+      <ul id="suggest" role="listbox" aria-label="Предложения" data-ta="aria-label:suggestions" hidden></ul>
+    </div>
+    <!-- Labels you added, then the view switches. -->
+    <div class="pills" id="pills">
+      <div class="tools" id="tools">
+        <button id="reset" class="tool" type="button" data-t="resetView" hidden>Начален изглед</button>
+        <button id="labels-toggle" class="tool" type="button" aria-pressed="true" title="Надписи, които се появяват при увеличение" data-ta="title:zoomLabelsTitle"><span class="check">✓</span><span data-t="zoomLabels">Надписи</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="chart" id="chart">
+    <p id="msg" role="status"></p>
+    <canvas id="c"></canvas>
+    <canvas id="hov" aria-hidden="true"></canvas>
+    <div class="nudge" id="nudge" aria-hidden="true"></div>
+    <div class="tip" id="tip"></div>
+  </div>
+  <section class="explore" aria-label="Разгледайте думите" data-ta="aria-label:explore">
+    <div class="filters">
+      <div class="range">
+        <div class="head"><b data-t="length">Дължина</b><output id="len-out"></output></div>
+        <div class="dual" id="len">
+          <div class="track"></div><div class="fill"></div>
+          <input type="range" aria-label="Най-малка дължина" data-ta="aria-label:lenLo"><input type="range" aria-label="Най-голяма дължина" data-ta="aria-label:lenHi">
+        </div>
+      </div>
+      <div class="range">
+        <div class="head"><b data-t="howCommon">Колко често се среща</b><output id="freq-out"></output></div>
+        <div class="dual" id="freq">
+          <div class="track"></div><div class="fill"></div>
+          <input type="range" aria-label="Най-ниска честота" data-ta="aria-label:freqLo"><input type="range" aria-label="Най-висока честота" data-ta="aria-label:freqHi">
+        </div>
+      </div>
+      <div class="fside">
+        <label class="familiar"><input type="checkbox" id="familiar"> <span data-t="familiar">Само познати думи</span></label>
+        <button type="button" class="clear" id="freset" data-t="filterReset" hidden>Нулиране</button>
+      </div>
+    </div>
+    <div class="ltabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-tab="long" data-t="tooLong">Твърде дълги</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="short" data-t="tooShort">Твърде къси</button>
+    </div>
+    <div class="lists" data-tab="long">
+      <section class="long-list"><h2><i style="background:var(--long)"></i><span data-t="tooLong">Твърде дълги</span></h2><div class="box"><table id="tlong"></table></div></section>
+      <section class="short-list"><h2><i style="background:var(--short)"></i><span data-t="tooShort">Твърде къси</span></h2><div class="box"><table id="tshort"></table></div></section>
+    </div>
+  </section>
+  <footer>
+    <button type="button" class="source" id="source" aria-haspopup="dialog">Източник</button>
+    <span class="links"><a id="lang-link" href="?lang=en" hreflang="en" lang="en">English</a> · <a href="https://shivers.dev/charts/word-length" data-t="credit">по идея на shivers.dev</a></span>
+  </footer>
+</main>
+  <dialog id="method" aria-labelledby="method-title">
+    <div class="head">
+      <h2 id="method-title" data-t="methodTitle">Методология</h2>
+      <p class="byline" data-t="byline">Този раздел е написан от Claude Opus 5.5</p>
+      <button type="button" class="close" aria-label="Затвори" data-ta="aria-label:close">×</button>
+    </div>
+    <div class="body" tabindex="-1" autofocus></div>
+  </dialog>
+<!-- Methodology text for each language; {{placeholders}} are filled from the data's meta when it opens. -->
+<template id="method-bg">
+{{METHOD_BG}}
+</template>
+<template id="method-en">
+{{METHOD_EN}}
+</template>
+<script>
+{{I18N}}
+</script>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+{{APP}}
+</script>
+</body>
+</html>
