@@ -229,7 +229,7 @@ def main():
                     help="words read in context; decision=exclude rows are left out")
     ap.add_argument("--sources", default="", help="comma list to restrict (default: all dirs)")
     ap.add_argument("--tiers", default="10000,20000,40000", help="lemma-rank cut-offs for tiers 0..n")
-    ap.add_argument("--default-words", default="средностатистически,местопрестъпление,законодателство,изключително,информация,благодаря,мерси,живот,ад,як,ой,еж")
+    ap.add_argument("--default-words", default="средностатистически,местопрестъпление,изключително,благодаря,живот,ад,еж,мех,куб,електрокардиограма,разпространение")
     args = ap.parse_args()
     os.makedirs(args.qa, exist_ok=True)
 
